@@ -1,0 +1,2904 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                              ./ti/Hardware/MASTER.o (__aeabi_uidiv)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                              ./ti/driverlib/dl_flashctl.o (__aeabi_idiv)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                              ./ti/Hardware/Servo.o (__aeabi_fcmpeq)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+                              ./ti/Hardware/Servo.o (__aeabi_f2uiz)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+                              ./empty.o (__aeabi_fadd)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+                              ./ti/Hardware/Servo.o (__aeabi_fdiv)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o) (__eqsf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o) (__gesf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o) (__lesf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+                              ./ti/Hardware/Servo.o (__aeabi_fmul)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+                              ./empty.o (__aeabi_fsub)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+                              ./empty.o (__aeabi_f2iz)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+                              ./ti/System/Other.o (__aeabi_i2f)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+                              ./empty.o (__aeabi_dadd)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+                              ./ti/System/FILTER.o (__aeabi_ddiv)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+                              ./empty.o (__aeabi_dmul)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+                              ./empty.o (__aeabi_dsub)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+                              ./ti/Hardware/Servo.o (__aeabi_d2iz)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+                              ./empty.o (__aeabi_i2d)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+                              ./empty.o (__aeabi_f2d)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+                              ./empty.o (__aeabi_d2f)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o) (__clzsi2)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+                              ./startup_mspm0g350x_gcc.o (__libc_init_array)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+                              ./ti/driverlib/dl_mcan.o (memcpy)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+                              ./ti/Hardware/bsp_gyro.o (memset)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+                              ./ti/Hardware/MASTER.o (vsprintf)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o) (_impure_ptr)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o) (_svfprintf_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (_dtoa_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (_free_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (_localeconv_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (_malloc_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (memchr)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o) (__malloc_lock)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o) (_Balloc)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (frexp)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o) (_sbrk_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (strlen)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (strncpy)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (__ssprint_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o) (_calloc_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o) (__global_locale)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o) (__retarget_lock_acquire_recursive)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o) (__ascii_mbtowc)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o) (memmove)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o) (_realloc_r)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o) (errno)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o) (strcmp)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o) (__ascii_wctomb)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o) (_ctype_)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+                              ./ti/System/Other.o (atanf)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o) (fabsf)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (__aeabi_dcmpeq)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (__aeabi_uldivmod)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o) (__eqdf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o) (__gedf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o) (__ledf2)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o) (__aeabi_dcmpun)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o) (__aeabi_ui2d)
+d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                              d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o) (__clzdi2)
+D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+                              D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o) (_sbrk)
+
+Allocating common symbols
+Common symbol       size              file
+
+__lock___atexit_recursive_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+Master_state        0x1               ./ti/Hardware/MASTER.o
+__lock___arc4random_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+errno               0x4               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+VOFA_RxFlag         0x1               ./ti/Hardware/VOFA.o
+Kal_Y               0x20              ./ti/System/FILTER.o
+__lock___env_recursive_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+__lock___sinit_recursive_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+VOFA_TxPacket       0x4               ./ti/Hardware/VOFA.o
+__lock___malloc_recursive_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+VOFA_RxPacket       0x3c              ./ti/Hardware/VOFA.o
+Kal_X               0x20              ./ti/System/FILTER.o
+YPID                0x20              ./ti/System/PID.o
+Master_RxFlag       0x1               ./ti/Hardware/MASTER.o
+__lock___at_quick_exit_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+OLED_GRAM           0x480             ./ti/Hardware/OLED.o
+__lock___dd_hash_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+__lock___tz_mutex   0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+XPID                0x20              ./ti/System/PID.o
+__lock___sfp_recursive_mutex
+                    0x1               D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+
+Discarded input sections
+
+ .bss.Runstate  0x00000000        0x4 ./empty.o
+ .bss.count     0x00000000        0x4 ./empty.o
+ .text.Master_Init
+                0x00000000       0x14 ./ti/Hardware/MASTER.o
+ .text.Master_SendByte
+                0x00000000       0x20 ./ti/Hardware/MASTER.o
+ .text.Master_SendArray
+                0x00000000       0x34 ./ti/Hardware/MASTER.o
+ .text.Master_SendString
+                0x00000000       0x2c ./ti/Hardware/MASTER.o
+ .text.Master_SendNumber
+                0x00000000       0x6c ./ti/Hardware/MASTER.o
+ .text.Master_Printf
+                0x00000000       0x48 ./ti/Hardware/MASTER.o
+ .text.Master_GetRxFlag
+                0x00000000       0x18 ./ti/Hardware/MASTER.o
+ COMMON         0x00000000        0x2 ./ti/Hardware/MASTER.o
+ .text.OLED_WR_Byte
+                0x00000000       0x6c ./ti/Hardware/OLED.o
+ .text.OLED_ColorTurn
+                0x00000000       0x18 ./ti/Hardware/OLED.o
+ .text.OLED_DisplayTurn
+                0x00000000       0x30 ./ti/Hardware/OLED.o
+ .text.OLED_DisPlay_On
+                0x00000000       0x1c ./ti/Hardware/OLED.o
+ .text.OLED_DisPlay_Off
+                0x00000000       0x1c ./ti/Hardware/OLED.o
+ .text.OLED_Refresh
+                0x00000000       0x54 ./ti/Hardware/OLED.o
+ .text.OLED_Clear
+                0x00000000       0x34 ./ti/Hardware/OLED.o
+ .text.OLED_DrawPoint
+                0x00000000       0x30 ./ti/Hardware/OLED.o
+ .text.OLED_DrawLine
+                0x00000000      0x110 ./ti/Hardware/OLED.o
+ .text.OLED_DrawCircle
+                0x00000000      0x130 ./ti/Hardware/OLED.o
+ .text.OLED_ShowChar
+                0x00000000      0x15c ./ti/Hardware/OLED.o
+ .text.OLED_ShowString
+                0x00000000       0x64 ./ti/Hardware/OLED.o
+ .text.OLED_Pow
+                0x00000000       0x18 ./ti/Hardware/OLED.o
+ .text.OLED_ShowNum
+                0x00000000       0x9c ./ti/Hardware/OLED.o
+ .text.OLED_ShowChinese
+                0x00000000      0x128 ./ti/Hardware/OLED.o
+ .text.OLED_ScrollDisplay
+                0x00000000       0xdc ./ti/Hardware/OLED.o
+ .text.OLED_ShowPicture
+                0x00000000      0x124 ./ti/Hardware/OLED.o
+ .text.OLED_Init
+                0x00000000      0x104 ./ti/Hardware/OLED.o
+ .rodata.Hzk1   0x00000000      0x160 ./ti/Hardware/OLED.o
+ .rodata.Hzk2   0x00000000       0x48 ./ti/Hardware/OLED.o
+ .rodata.Hzk3   0x00000000       0x80 ./ti/Hardware/OLED.o
+ .rodata.Hzk4   0x00000000      0x200 ./ti/Hardware/OLED.o
+ .rodata.asc2_0806
+                0x00000000      0x228 ./ti/Hardware/OLED.o
+ .rodata.asc2_1206
+                0x00000000      0x474 ./ti/Hardware/OLED.o
+ .rodata.asc2_1608
+                0x00000000      0x5f0 ./ti/Hardware/OLED.o
+ .rodata.asc2_2412
+                0x00000000      0xd5c ./ti/Hardware/OLED.o
+ COMMON         0x00000000      0x480 ./ti/Hardware/OLED.o
+ .text.Gimbal_Set_y
+                0x00000000       0x74 ./ti/Hardware/Servo.o
+ .text.VOFA_SendByte
+                0x00000000       0x20 ./ti/Hardware/VOFA.o
+ .text.VOFA_SendArray
+                0x00000000       0x34 ./ti/Hardware/VOFA.o
+ .text.VOFA_SendString
+                0x00000000       0x2c ./ti/Hardware/VOFA.o
+ .text.VOFA_SendPacket
+                0x00000000       0x54 ./ti/Hardware/VOFA.o
+ .text.VOFA_SendNumber
+                0x00000000       0x6c ./ti/Hardware/VOFA.o
+ .bss.XY_Flag   0x00000000        0x1 ./ti/Hardware/VOFA.o
+ .text.Delay_s  0x00000000       0x1c ./ti/System/Delay.o
+ .text.KalmanFilter_Update
+                0x00000000       0x90 ./ti/System/FILTER.o
+ .text.Pow      0x00000000       0x14 ./ti/System/Other.o
+ .text.DL_ADC12_setClockConfig
+                0x00000000       0x40 ./ti/driverlib/dl_adc12.o
+ .text.DL_ADC12_getClockConfig
+                0x00000000       0x30 ./ti/driverlib/dl_adc12.o
+ .text.DL_AES_setKey
+                0x00000000       0x38 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_setKeyAligned
+                0x00000000       0x24 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadDataIn
+                0x00000000       0x24 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadDataInAligned
+                0x00000000       0x18 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_getDataOut
+                0x00000000       0x20 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_getDataOutAligned
+                0x00000000       0x18 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadXORDataIn
+                0x00000000       0x24 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadXORDataInAligned
+                0x00000000       0x18 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadXORDataInWithoutTrigger
+                0x00000000       0x24 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_loadXORDataInWithoutTriggerAligned
+                0x00000000       0x18 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_xorData
+                0x00000000       0x24 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_xorDataAligned
+                0x00000000       0x14 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_saveConfiguration
+                0x00000000       0x50 ./ti/driverlib/dl_aes.o
+ .text.DL_AES_restoreConfiguration
+                0x00000000       0x4c ./ti/driverlib/dl_aes.o
+ .text.DL_CRC_calculateBlock32
+                0x00000000       0x2c ./ti/driverlib/dl_crc.o
+ .text.DL_CRC_calculateMemoryRange32
+                0x00000000       0x28 ./ti/driverlib/dl_crc.o
+ .text.DL_CRC_calculateBlock16
+                0x00000000       0x40 ./ti/driverlib/dl_crc.o
+ .text.DL_CRC_calculateMemoryRange16
+                0x00000000       0x3c ./ti/driverlib/dl_crc.o
+ .text.DL_DAC12_init
+                0x00000000       0x7c ./ti/driverlib/dl_dac12.o
+ .text.DL_DAC12_outputBlocking8
+                0x00000000       0x1c ./ti/driverlib/dl_dac12.o
+ .text.DL_DAC12_outputBlocking12
+                0x00000000       0x20 ./ti/driverlib/dl_dac12.o
+ .text.DL_DAC12_fillFIFO8
+                0x00000000       0x2c ./ti/driverlib/dl_dac12.o
+ .text.DL_DAC12_fillFIFO12
+                0x00000000       0x34 ./ti/driverlib/dl_dac12.o
+ .text.DL_DAC12_performSelfCalibrationBlocking
+                0x00000000       0x14 ./ti/driverlib/dl_dac12.o
+ .text.DL_DMA_initChannel
+                0x00000000       0x44 ./ti/driverlib/dl_dma.o
+ .ramfunc       0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_eraseMemory
+                0x00000000       0x18 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_eraseMemoryFromRAM
+                0x00000000       0x18 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory8
+                0x00000000       0x28 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM8
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory16
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM16
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory32
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM32
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory64
+                0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM64
+                0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory8WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM8WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory16WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM16WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory32WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM32WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory64WithECCGenerated
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM64WithECCGenerated
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory8WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM8WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory16WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM16WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory32WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM32WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemory64WithECCManual
+                0x00000000       0x44 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM64WithECCManual
+                0x00000000       0x44 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_unprotectMainMemory
+                0x00000000       0x1c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_unprotectDataMemory
+                0x00000000       0x1c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_protectMainMemory
+                0x00000000       0x20 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_unprotectNonMainMemory
+                0x00000000        0xc ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_protectNonMainMemory
+                0x00000000       0x10 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_unprotectAllMemory
+                0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_protectAllMemory
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_unprotectSector
+                0x00000000      0x128 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryBlocking64WithECCGenerated
+                0x00000000       0xd0 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryBlockingFromRAM64WithECCGenerated
+                0x00000000       0xb0 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryBlocking64WithECCManual
+                0x00000000       0xdc ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryBlockingFromRAM64WithECCManual
+                0x00000000       0xcc ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryBlocking
+                0x00000000       0xe4 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_programMemoryFromRAM
+                0x00000000       0xac ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_protectSector
+                0x00000000      0x12c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify8
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify16
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify32
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify64
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM8
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM16
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM32
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM64
+                0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM8WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM16WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM32WithECCGenerated
+                0x00000000       0x2c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM64WithECCGenerated
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM8WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM16WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM32WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerifyFromRAM64WithECCManual
+                0x00000000       0x44 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify8WithECCGenerated
+                0x00000000       0x30 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify16WithECCGenerated
+                0x00000000       0x30 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify32WithECCGenerated
+                0x00000000       0x30 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify64WithECCGenerated
+                0x00000000       0x3c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify8WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify16WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify32WithECCManual
+                0x00000000       0x38 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_readVerify64WithECCManual
+                0x00000000       0x44 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_blankVerify
+                0x00000000       0x18 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_blankVerifyFromRAM
+                0x00000000       0x18 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_eraseDataBank
+                0x00000000       0xc4 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_massErase
+                0x00000000       0x8c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_factoryReset
+                0x00000000       0x48 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_massEraseMultiBank
+                0x00000000      0x170 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_factoryResetMultiBank
+                0x00000000       0x48 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_eraseDataBankFromRAM
+                0x00000000       0xa8 ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_massEraseFromRAM
+                0x00000000       0x6c ./ti/driverlib/dl_flashctl.o
+ .text.DL_FlashCTL_factoryResetFromRAM
+                0x00000000       0x34 ./ti/driverlib/dl_flashctl.o
+ .rodata.CSWTCH.105
+                0x00000000        0x6 ./ti/driverlib/dl_flashctl.o
+ .text.DL_I2C_getClockConfig
+                0x00000000       0x1c ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_fillControllerTXFIFO
+                0x00000000       0x48 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_flushControllerTXFIFO
+                0x00000000       0x34 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_flushControllerRXFIFO
+                0x00000000       0x30 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_fillTargetTXFIFO
+                0x00000000       0x4c ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_flushTargetTXFIFO
+                0x00000000       0x34 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_flushTargetRXFIFO
+                0x00000000       0x30 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_transmitTargetDataBlocking
+                0x00000000       0x1c ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_transmitTargetDataCheck
+                0x00000000       0x24 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_receiveTargetDataBlocking
+                0x00000000       0x18 ./ti/driverlib/dl_i2c.o
+ .text.DL_I2C_receiveTargetDataCheck
+                0x00000000       0x1c ./ti/driverlib/dl_i2c.o
+ .text.DL_MathACL_configOperation
+                0x00000000       0x34 ./ti/driverlib/dl_mathacl.o
+ .text.DL_MCAN_isReady
+                0x00000000       0x1c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_setClockConfig
+                0x00000000       0x24 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getClockConfig
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_isInReset
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_isFDOpEnable
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_isMemInitDone
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_setOpMode
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getOpMode
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_init
+                0x00000000      0x12c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_config
+                0x00000000       0xf4 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccConfig
+                0x00000000       0x8c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_setBitTime
+                0x00000000       0xec ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_msgRAMConfig
+                0x00000000      0x23c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_setExtIDAndMask
+                0x00000000       0x40 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_writeMsgRam
+                0x00000000      0x180 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_TXBufAddReq
+                0x00000000       0x30 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getNewDataStatus
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_clearNewDataStatus
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_readMsgRam
+                0x00000000      0x1a8 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_readTxEventFIFO
+                0x00000000       0x68 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_addStdMsgIDFilter
+                0x00000000       0x30 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_addExtMsgIDFilter
+                0x00000000       0x34 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_lpbkModeEnable
+                0x00000000       0x6c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getErrCounters
+                0x00000000       0x2c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getProtocolStatus
+                0x00000000       0x54 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_enableIntr
+                0x00000000       0x1c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_selectIntrLine
+                0x00000000       0x1c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getIntrLineSelectStatus
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_enableIntrLine
+                0x00000000       0x1c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getIntrStatus
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_clearIntrStatus
+                0x00000000       0x14 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getHighPriorityMsgStatus
+                0x00000000       0x2c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getRxFIFOStatus
+                0x00000000       0x64 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_writeRxFIFOAck
+                0x00000000       0x50 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxFIFOQueStatus
+                0x00000000       0x24 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxBufReqPend
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_txBufCancellationReq
+                0x00000000       0x30 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxBufTransmissionStatus
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_txBufCancellationStatus
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_TXBufTransIntrEnable
+                0x00000000       0x34 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxBufCancellationIntrEnable
+                0x00000000       0x34 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxEventFIFOStatus
+                0x00000000       0x2c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_addClockStopRequest
+                0x00000000       0x24 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_writeTxEventFIFOAck
+                0x00000000       0x30 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccForceError
+                0x00000000       0xd0 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccGetErrorStatus
+                0x00000000       0x6c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccClearErrorStatus
+                0x00000000       0x64 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccWriteEOI
+                0x00000000       0x2c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccEnableIntr
+                0x00000000       0x4c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccGetIntrStatus
+                0x00000000       0x28 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccClearIntrStatus
+                0x00000000       0x2c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSCounterConfig
+                0x00000000       0x14 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSCounterEnable
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSEnableIntr
+                0x00000000       0x20 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSWriteEOI
+                0x00000000       0x18 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSGetUnservicedIntrCount
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getRevisionId
+                0x00000000       0x4c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getClockStopAck
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSSetRawStatus
+                0x00000000       0x14 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSClearRawStatus
+                0x00000000       0x14 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getRxPinState
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_setTxPinState
+                0x00000000       0x3c ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTxPinState
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTSCounterVal
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getClkStopAck
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getBitTime
+                0x00000000       0x50 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_resetTSCounter
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getTOCounterVal
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccAggrGetRevisionId
+                0x00000000       0x20 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_eccWrapGetRevisionId
+                0x00000000       0x48 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_extTSIsIntrEnable
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getEndianVal
+                0x00000000        0xc ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_getExtIDANDMask
+                0x00000000       0x10 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_saveConfiguration
+                0x00000000      0x190 ./ti/driverlib/dl_mcan.o
+ .text.DL_MCAN_restoreConfiguration
+                0x00000000      0x1d4 ./ti/driverlib/dl_mcan.o
+ .rodata        0x00000000       0x60 ./ti/driverlib/dl_mcan.o
+ .text.DL_OPA_increaseGain
+                0x00000000       0x3c ./ti/driverlib/dl_opa.o
+ .text.DL_OPA_decreaseGain
+                0x00000000       0x3c ./ti/driverlib/dl_opa.o
+ .text.DL_RTC_Common_initCalendar
+                0x00000000      0x110 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_getCalendarTime
+                0x00000000       0xbc ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_setCalendarAlarm1
+                0x00000000       0x94 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_getCalendarAlarm1
+                0x00000000       0x7c ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_enableCalendarAlarm1
+                0x00000000       0x68 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_disableCalendarAlarm1
+                0x00000000       0x68 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_setCalendarAlarm2
+                0x00000000       0x94 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_getCalendarAlarm2
+                0x00000000       0x7c ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_enableCalendarAlarm2
+                0x00000000       0x64 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_RTC_Common_disableCalendarAlarm2
+                0x00000000       0x64 ./ti/driverlib/dl_rtc_common.o
+ .text.DL_SPI_init
+                0x00000000       0x40 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_setClockConfig
+                0x00000000       0x14 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_getClockConfig
+                0x00000000       0x14 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataBlocking8
+                0x00000000       0x1c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataBlocking16
+                0x00000000       0x1c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataBlocking32
+                0x00000000       0x18 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataBlocking8
+                0x00000000       0x18 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataBlocking16
+                0x00000000       0x18 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataBlocking32
+                0x00000000       0x18 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataCheck8
+                0x00000000       0x20 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataCheck16
+                0x00000000       0x20 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_receiveDataCheck32
+                0x00000000       0x20 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataCheck8
+                0x00000000       0x1c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataCheck16
+                0x00000000       0x1c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_transmitDataCheck32
+                0x00000000       0x1c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_drainRXFIFO8
+                0x00000000       0x2c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_drainRXFIFO16
+                0x00000000       0x34 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_drainRXFIFO32
+                0x00000000       0x34 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_fillTXFIFO8
+                0x00000000       0x2c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_fillTXFIFO16
+                0x00000000       0x2c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_saveConfiguration
+                0x00000000       0x70 ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_restoreConfiguration
+                0x00000000       0x7c ./ti/driverlib/dl_spi.o
+ .text.DL_SPI_fillTXFIFO32
+                0x00000000       0x2c ./ti/driverlib/dl_spi.o
+ .text.DL_Timer_getInChanConfig
+                0x00000000       0x4c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getClockConfig
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initTimerMode
+                0x00000000       0x74 ./ti/driverlib/dl_timer.o
+ .rodata.DL_Timer_initTimerMode
+                0x00000000       0x8c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initCaptureMode
+                0x00000000      0x110 ./ti/driverlib/dl_timer.o
+ .rodata.DL_Timer_initCaptureMode
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initCaptureTriggerMode
+                0x00000000       0x90 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initCaptureCombinedMode
+                0x00000000       0xe0 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initCompareMode
+                0x00000000       0xac ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_initCompareTriggerMode
+                0x00000000       0x78 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareValue
+                0x00000000       0x14 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setCaptureCompareCtl
+                0x00000000       0x24 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareCtl
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setSecondCompSrcDn
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getSecondCompSrcDn
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setSecondCompSrcUp
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getSecondCompSrcUp
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setSecondCompActionDn
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getSecondCompActionDn
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setSecondCompActionUp
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getSecondCompActionUp
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_enableSuppressionOfCompEvent
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_disableSuppressionOfCompEvent
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptCompUpdateMethod
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setCaptCompActUpdateMethod
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptCompActUpdateMethod
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareOutCtl
+                0x00000000       0x14 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setCaptureCompareAction
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareAction
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_overrideCCPOut
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setCaptureCompareInput
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareInput
+                0x00000000       0x14 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setCaptureCompareInputFilter
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getCaptureCompareInputFilter
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_enableCaptureCompareInputFilter
+                0x00000000       0x18 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_disableCaptureCompareInputFilter
+                0x00000000       0x1c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_isCaptureCompareInputFilterEnabled
+                0x00000000       0x14 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_saveConfiguration
+                0x00000000      0x1a4 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_restoreConfiguration
+                0x00000000      0x1c0 ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_setFaultSourceConfig
+                0x00000000       0x2c ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_getFaultSourceConfig
+                0x00000000       0x20 ./ti/driverlib/dl_timer.o
+ .text.DL_TimerA_saveConfiguration
+                0x00000000      0x1e0 ./ti/driverlib/dl_timer.o
+ .text.DL_TimerA_restoreConfiguration
+                0x00000000      0x1dc ./ti/driverlib/dl_timer.o
+ .text.DL_Timer_configQEIHallInputMode
+                0x00000000       0x30 ./ti/driverlib/dl_timer.o
+ .rodata.CSWTCH.77
+                0x00000000        0x4 ./ti/driverlib/dl_timer.o
+ .text.DL_TRNG_saveConfiguration
+                0x00000000       0x34 ./ti/driverlib/dl_trng.o
+ .text.DL_TRNG_restoreConfiguration
+                0x00000000       0x48 ./ti/driverlib/dl_trng.o
+ .text.DL_UART_getClockConfig
+                0x00000000       0x14 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_configBaudRate
+                0x00000000       0xb0 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_configIrDAMode
+                0x00000000       0x40 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_setIrDAPulseLength
+                0x00000000       0x34 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_receiveDataBlocking
+                0x00000000       0x1c ./ti/driverlib/dl_uart.o
+ .text.DL_UART_transmitDataBlocking
+                0x00000000       0x18 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_receiveDataCheck
+                0x00000000       0x20 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_transmitDataCheck
+                0x00000000       0x1c ./ti/driverlib/dl_uart.o
+ .text.DL_UART_drainRXFIFO
+                0x00000000       0x2c ./ti/driverlib/dl_uart.o
+ .text.DL_UART_fillTXFIFO
+                0x00000000       0x2c ./ti/driverlib/dl_uart.o
+ .text.DL_UART_Main_saveConfiguration
+                0x00000000       0x84 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_Main_restoreConfiguration
+                0x00000000       0x90 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_Extend_saveConfiguration
+                0x00000000       0xa8 ./ti/driverlib/dl_uart.o
+ .text.DL_UART_Extend_restoreConfiguration
+                0x00000000       0xc0 ./ti/driverlib/dl_uart.o
+ .text.DL_VREF_configReference
+                0x00000000       0x24 ./ti/driverlib/dl_vref.o
+ .text.DL_VREF_setClockConfig
+                0x00000000       0x14 ./ti/driverlib/dl_vref.o
+ .text.DL_VREF_getClockConfig
+                0x00000000       0x14 ./ti/driverlib/dl_vref.o
+ .text.DL_Interrupt_registerInterrupt
+                0x00000000       0x34 ./ti/driverlib/m0p/dl_interrupt.o
+ .text.DL_Interrupt_unregisterInterrupt
+                0x00000000       0x14 ./ti/driverlib/m0p/dl_interrupt.o
+ .text.DL_SYSCTL_setLFCLKSourceLFXT
+                0x00000000       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_switchMCLKfromSYSOSCtoLFCLK
+                0x00000000       0x60 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_switchMCLKfromLFCLKtoSYSOSC
+                0x00000000       0x3c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_switchMCLKfromHSCLKtoSYSOSC
+                0x00000000       0x28 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_setHFCLKSourceHFXT
+                0x00000000       0x60 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_configFCC
+                0x00000000       0x1c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_getPowerPolicyRUNSLEEP
+                0x00000000       0x38 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_getPowerPolicySTOP
+                0x00000000       0x3c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text.DL_SYSCTL_getPowerPolicySTANDBY
+                0x00000000       0x30 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .rodata._global_impure_ptr
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .text.__localeconv_l
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .text.localeconv
+                0x00000000        0x8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .text.__s2b    0x00000000       0x98 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text.__ulp    0x00000000       0x48 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text.__b2d    0x00000000       0xc8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text.__ratio  0x00000000       0x68 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text._mprec_log10
+                0x00000000       0x34 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text.__copybits
+                0x00000000       0x40 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text.__any_on
+                0x00000000       0x50 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .rodata.__mprec_tinytens
+                0x00000000       0x28 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .rodata._svfiprintf_r.str1.4
+                0x00000000       0x2f D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .text._svfiprintf_r
+                0x00000000      0xb84 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .rodata._svfiprintf_r
+                0x00000000      0x16c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .rodata.blanks.7324
+                0x00000000       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .rodata.zeroes.7325
+                0x00000000       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .text._setlocale_r
+                0x00000000       0x44 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .text.__locale_mb_cur_max
+                0x00000000       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .text.setlocale
+                0x00000000       0x18 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .bss._PathLocale
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .text.__retarget_lock_init
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text._mbtowc_r
+                0x00000000       0x18 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .text.cleanup_glue
+                0x00000000       0x1c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0x94 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .text._wctomb_r
+                0x00000000       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00020000         xr
+SRAM             0x20200000         0x00008000         xrw
+BCR_CONFIG       0x41c00000         0x000000ff         r
+BSL_CONFIG       0x41c00100         0x00000080         r
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./empty.o
+LOAD ./ti_msp_dl_config.o
+LOAD ./startup_mspm0g350x_gcc.o
+LOAD ./ti/Hardware/Button.o
+LOAD ./ti/Hardware/LED.o
+LOAD ./ti/Hardware/MASTER.o
+LOAD ./ti/Hardware/OLED.o
+LOAD ./ti/Hardware/Servo.o
+LOAD ./ti/Hardware/VOFA.o
+LOAD ./ti/Hardware/bsp_gyro.o
+LOAD ./ti/System/Delay.o
+LOAD ./ti/System/FILTER.o
+LOAD ./ti/System/Other.o
+LOAD ./ti/System/PID.o
+LOAD ./ti/driverlib/dl_adc12.o
+LOAD ./ti/driverlib/dl_aes.o
+LOAD ./ti/driverlib/dl_aesadv.o
+LOAD ./ti/driverlib/dl_common.o
+LOAD ./ti/driverlib/dl_comp.o
+LOAD ./ti/driverlib/dl_crc.o
+LOAD ./ti/driverlib/dl_crcp.o
+LOAD ./ti/driverlib/dl_dac12.o
+LOAD ./ti/driverlib/dl_dma.o
+LOAD ./ti/driverlib/dl_flashctl.o
+LOAD ./ti/driverlib/dl_gpamp.o
+LOAD ./ti/driverlib/dl_gpio.o
+LOAD ./ti/driverlib/dl_i2c.o
+LOAD ./ti/driverlib/dl_iwdt.o
+LOAD ./ti/driverlib/dl_keystorectl.o
+LOAD ./ti/driverlib/dl_lcd.o
+LOAD ./ti/driverlib/dl_lfss.o
+LOAD ./ti/driverlib/dl_mathacl.o
+LOAD ./ti/driverlib/dl_mcan.o
+LOAD ./ti/driverlib/dl_opa.o
+LOAD ./ti/driverlib/dl_rtc.o
+LOAD ./ti/driverlib/dl_rtc_a.o
+LOAD ./ti/driverlib/dl_rtc_b.o
+LOAD ./ti/driverlib/dl_rtc_common.o
+LOAD ./ti/driverlib/dl_scratchpad.o
+LOAD ./ti/driverlib/dl_spi.o
+LOAD ./ti/driverlib/dl_tamperio.o
+LOAD ./ti/driverlib/dl_timer.o
+LOAD ./ti/driverlib/dl_timera.o
+LOAD ./ti/driverlib/dl_timerg.o
+LOAD ./ti/driverlib/dl_trng.o
+LOAD ./ti/driverlib/dl_uart.o
+LOAD ./ti/driverlib/dl_vref.o
+LOAD ./ti/driverlib/dl_wwdt.o
+LOAD ./ti/driverlib/m0p/dl_factoryregion.o
+LOAD ./ti/driverlib/m0p/dl_interrupt.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+LOAD ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+                0x00000000                _Min_Heap_Size = 0x0
+                0x00000080                _Min_Stack_Size = 0x80
+                0x00000000                PROVIDE (_intvecs_base_address = DEFINED (_intvecs_base_address)?_intvecs_base_address:0x0)
+
+.intvecs        0x00000000       0xc0
+ *(.intvecs)
+ .intvecs       0x00000000       0xc0 ./startup_mspm0g350x_gcc.o
+                0x00000000                interruptVectors
+                0x20200000                PROVIDE (_vtable_base_address = DEFINED (_vtable_base_address)?_vtable_base_address:0x20200000)
+
+.vtable         0x20200000       0xc0
+ *(.vtable)
+ *fill*         0x20200000        0x0 
+ .vtable        0x20200000       0xc0 ./ti/driverlib/m0p/dl_interrupt.o
+
+.text           0x000000c0     0x93c0
+ CREATE_OBJECT_SYMBOLS
+ *(.text)
+ .text          0x000000c0        0x0 ./empty.o
+ .text          0x000000c0        0x0 ./ti_msp_dl_config.o
+ .text          0x000000c0        0x0 ./startup_mspm0g350x_gcc.o
+ .text          0x000000c0        0x0 ./ti/Hardware/Button.o
+ .text          0x000000c0        0x0 ./ti/Hardware/LED.o
+ .text          0x000000c0        0x0 ./ti/Hardware/MASTER.o
+ .text          0x000000c0        0x0 ./ti/Hardware/OLED.o
+ .text          0x000000c0        0x0 ./ti/Hardware/Servo.o
+ .text          0x000000c0        0x0 ./ti/Hardware/VOFA.o
+ .text          0x000000c0        0x0 ./ti/Hardware/bsp_gyro.o
+ .text          0x000000c0        0x0 ./ti/System/Delay.o
+ .text          0x000000c0        0x0 ./ti/System/FILTER.o
+ .text          0x000000c0        0x0 ./ti/System/Other.o
+ .text          0x000000c0        0x0 ./ti/System/PID.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_adc12.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_aes.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_aesadv.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_common.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_comp.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_crc.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_crcp.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_dac12.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_dma.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_flashctl.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_gpamp.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_gpio.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_i2c.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_iwdt.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_keystorectl.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_lcd.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_lfss.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_mathacl.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_mcan.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_opa.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_rtc.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_rtc_a.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_rtc_b.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_rtc_common.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_scratchpad.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_spi.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_tamperio.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_timer.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_timera.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_timerg.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_trng.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_uart.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_vref.o
+ .text          0x000000c0        0x0 ./ti/driverlib/dl_wwdt.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/dl_factoryregion.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/dl_interrupt.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .text          0x000000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+ .text          0x000000c0      0x114 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x000000c0                __aeabi_uidiv
+                0x000000c0                __udivsi3
+                0x000001cc                __aeabi_uidivmod
+ .text          0x000001d4      0x1d4 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                0x000001d4                __divsi3
+                0x000001d4                __aeabi_idiv
+                0x000003a0                __aeabi_idivmod
+ .text          0x000003a8        0x4 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x000003a8                __aeabi_idiv0
+                0x000003a8                __aeabi_ldiv0
+ .text          0x000003ac       0x74 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                0x000003ac                __aeabi_cfrcmple
+                0x000003b4                __aeabi_cfcmpeq
+                0x000003b4                __aeabi_cfcmple
+                0x000003c4                __aeabi_fcmpeq
+                0x000003d0                __aeabi_fcmplt
+                0x000003e4                __aeabi_fcmple
+                0x000003f8                __aeabi_fcmpgt
+                0x0000040c                __aeabi_fcmpge
+ .text          0x00000420       0x30 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+                0x00000420                __fixunssfsi
+                0x00000420                __aeabi_f2uiz
+ .text          0x00000450      0x338 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+                0x00000450                __aeabi_fadd
+ .text          0x00000788      0x218 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+                0x00000788                __aeabi_fdiv
+ .text          0x000009a0       0x50 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+                0x000009a0                __eqsf2
+                0x000009a0                __nesf2
+ .text          0x000009f0       0x98 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+                0x000009f0                __gesf2
+                0x000009f0                __gtsf2
+ .text          0x00000a88       0x94 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+                0x00000a88                __ltsf2
+                0x00000a88                __lesf2
+ .text          0x00000b1c      0x234 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+                0x00000b1c                __aeabi_fmul
+ .text          0x00000d50      0x390 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+                0x00000d50                __aeabi_fsub
+ .text          0x000010e0       0x40 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+                0x000010e0                __aeabi_f2iz
+ .text          0x00001120       0x8c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+                0x00001120                __aeabi_i2f
+ .text          0x000011ac      0x6d4 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+                0x000011ac                __aeabi_dadd
+ .text          0x00001880      0x5d0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+                0x00001880                __aeabi_ddiv
+ .text          0x00001e50      0x4d8 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+                0x00001e50                __aeabi_dmul
+ .text          0x00002328      0x724 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+                0x00002328                __aeabi_dsub
+ .text          0x00002a4c       0x6c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+                0x00002a4c                __aeabi_d2iz
+ .text          0x00002ab8       0x60 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+                0x00002ab8                __aeabi_i2d
+ .text          0x00002b18       0x90 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+                0x00002b18                __aeabi_f2d
+ .text          0x00002ba8      0x110 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+                0x00002ba8                __aeabi_d2f
+ .text          0x00002cb8       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                0x00002cb8                __clzsi2
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+ .text          0x00002cf4        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .text          0x00002cf4       0x88 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+                0x00002cf4                strcmp
+ .text          0x00002d7c        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+ .text          0x00002d7c        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+ .text          0x00002d7c        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .text          0x00002d7c        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+ .text          0x00002d7c       0x7c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o)
+                0x00002d7c                __aeabi_cdrcmple
+                0x00002d8c                __aeabi_cdcmple
+                0x00002d8c                __aeabi_cdcmpeq
+                0x00002d9c                __aeabi_dcmpeq
+                0x00002da8                __aeabi_dcmplt
+                0x00002dbc                __aeabi_dcmple
+                0x00002dd0                __aeabi_dcmpgt
+                0x00002de4                __aeabi_dcmpge
+ .text          0x00002df8       0x40 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                0x00002df8                __aeabi_uldivmod
+ .text          0x00002e38      0x198 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x00002e38                __udivmoddi4
+ .text          0x00002fd0       0x78 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+                0x00002fd0                __nedf2
+                0x00002fd0                __eqdf2
+ .text          0x00003048       0xe4 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+                0x00003048                __gedf2
+                0x00003048                __gtdf2
+ .text          0x0000312c       0xe0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+                0x0000312c                __ledf2
+                0x0000312c                __ltdf2
+ .text          0x0000320c       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+                0x0000320c                __aeabi_dcmpun
+ .text          0x00003248       0x4c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+                0x00003248                __aeabi_ui2d
+ .text          0x00003294       0x18 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                0x00003294                __clzdi2
+ .text          0x000032ac        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+                0x000032b0                . = ALIGN (0x8)
+ *fill*         0x000032ac        0x4 
+ *(.text.*)
+ .text.CAR_Mode_3
+                0x000032b0      0x2e0 ./empty.o
+                0x000032b0                CAR_Mode_3
+ .text.CAR_Mode_4
+                0x00003590      0x148 ./empty.o
+                0x00003590                CAR_Mode_4
+ .text.startup.main
+                0x000036d8      0x228 ./empty.o
+                0x000036d8                main
+ .text.SYSCFG_DL_initPower
+                0x00003900       0x78 ./ti_msp_dl_config.o
+                0x00003900                SYSCFG_DL_initPower
+ .text.SYSCFG_DL_GPIO_init
+                0x00003978       0xb4 ./ti_msp_dl_config.o
+                0x00003978                SYSCFG_DL_GPIO_init
+ .text.SYSCFG_DL_SYSCTL_init
+                0x00003a2c       0x90 ./ti_msp_dl_config.o
+                0x00003a2c                SYSCFG_DL_SYSCTL_init
+ .text.SYSCFG_DL_SYSCTL_CLK_init
+                0x00003abc       0x1c ./ti_msp_dl_config.o
+                0x00003abc                SYSCFG_DL_SYSCTL_CLK_init
+ .text.SYSCFG_DL_Servo_Yaw_init
+                0x00003ad8       0x74 ./ti_msp_dl_config.o
+                0x00003ad8                SYSCFG_DL_Servo_Yaw_init
+ .text.SYSCFG_DL_Servo_Roll_init
+                0x00003b4c       0x6c ./ti_msp_dl_config.o
+                0x00003b4c                SYSCFG_DL_Servo_Roll_init
+ .text.SYSCFG_DL_OLED_init
+                0x00003bb8       0x74 ./ti_msp_dl_config.o
+                0x00003bb8                SYSCFG_DL_OLED_init
+ .text.SYSCFG_DL_VOFA_init
+                0x00003c2c       0x98 ./ti_msp_dl_config.o
+                0x00003c2c                SYSCFG_DL_VOFA_init
+ .text.SYSCFG_DL_Master_init
+                0x00003cc4       0x9c ./ti_msp_dl_config.o
+                0x00003cc4                SYSCFG_DL_Master_init
+ .text.SYSCFG_DL_init
+                0x00003d60       0x28 ./ti_msp_dl_config.o
+                0x00003d60                SYSCFG_DL_init
+ .text.Default_Handler
+                0x00003d88        0x4 ./startup_mspm0g350x_gcc.o
+                0x00003d88                TIMG6_IRQHandler
+                0x00003d88                TIMG8_IRQHandler
+                0x00003d88                I2C0_IRQHandler
+                0x00003d88                HardFault_Handler
+                0x00003d88                SysTick_Handler
+                0x00003d88                PendSV_Handler
+                0x00003d88                NMI_Handler
+                0x00003d88                I2C1_IRQHandler
+                0x00003d88                TIMA1_IRQHandler
+                0x00003d88                ADC0_IRQHandler
+                0x00003d88                SPI1_IRQHandler
+                0x00003d88                TIMG0_IRQHandler
+                0x00003d88                ADC1_IRQHandler
+                0x00003d88                GROUP1_IRQHandler
+                0x00003d88                RTC_IRQHandler
+                0x00003d88                GROUP0_IRQHandler
+                0x00003d88                UART2_IRQHandler
+                0x00003d88                Default_Handler
+                0x00003d88                SVC_Handler
+                0x00003d88                TIMG12_IRQHandler
+                0x00003d88                DAC0_IRQHandler
+                0x00003d88                TIMG7_IRQHandler
+                0x00003d88                SPI0_IRQHandler
+                0x00003d88                AES_IRQHandler
+                0x00003d88                DMA_IRQHandler
+                0x00003d88                TIMA0_IRQHandler
+                0x00003d88                UART3_IRQHandler
+                0x00003d88                CANFD0_IRQHandler
+ .text.Reset_Handler
+                0x00003d8c       0x8c ./startup_mspm0g350x_gcc.o
+                0x00003d8c                Reset_Handler
+ .text.initStub
+                0x00003e18        0x4 ./startup_mspm0g350x_gcc.o
+                0x00003e18                initStub
+                0x00003e18                _init
+ .text.Button_Init
+                0x00003e1c       0x20 ./ti/Hardware/Button.o
+                0x00003e1c                Button_Init
+ .text.Button_GetNum
+                0x00003e3c      0x120 ./ti/Hardware/Button.o
+                0x00003e3c                Button_GetNum
+ .text.LED_Open
+                0x00003f5c       0x14 ./ti/Hardware/LED.o
+                0x00003f5c                LED_Open
+ .text.LED_Close
+                0x00003f70       0x10 ./ti/Hardware/LED.o
+                0x00003f70                LED_Close
+ .text.UART1_IRQHandler
+                0x00003f80       0x28 ./ti/Hardware/MASTER.o
+                0x00003f80                UART1_IRQHandler
+ .text.Servo_SetAngle_Roll
+                0x00003fa8       0x40 ./ti/Hardware/Servo.o
+                0x00003fa8                Servo_SetAngle_Roll
+ .text.Servo_SetSpeed_Yaw
+                0x00003fe8       0x94 ./ti/Hardware/Servo.o
+                0x00003fe8                Servo_SetSpeed_Yaw
+ .text.VOFA_Init
+                0x0000407c       0x14 ./ti/Hardware/VOFA.o
+                0x0000407c                VOFA_Init
+ .text.VOFA_GetRxFlag
+                0x00004090       0x18 ./ti/Hardware/VOFA.o
+                0x00004090                VOFA_GetRxFlag
+ .text.VOFA_Printf
+                0x000040a8       0x48 ./ti/Hardware/VOFA.o
+                0x000040a8                VOFA_Printf
+ .text.UART0_IRQHandler
+                0x000040f0       0xc8 ./ti/Hardware/VOFA.o
+                0x000040f0                UART0_IRQHandler
+ .text.IIC_Start
+                0x000041b8       0x48 ./ti/Hardware/bsp_gyro.o
+                0x000041b8                IIC_Start
+ .text.IIC_Stop
+                0x00004200       0x40 ./ti/Hardware/bsp_gyro.o
+                0x00004200                IIC_Stop
+ .text.IIC_Send_Ack
+                0x00004240       0x58 ./ti/Hardware/bsp_gyro.o
+                0x00004240                IIC_Send_Ack
+ .text.I2C_WaitAck
+                0x00004298       0x78 ./ti/Hardware/bsp_gyro.o
+                0x00004298                I2C_WaitAck
+ .text.Send_Byte
+                0x00004310       0x7c ./ti/Hardware/bsp_gyro.o
+                0x00004310                Send_Byte
+ .text.Read_Byte
+                0x0000438c       0x70 ./ti/Hardware/bsp_gyro.o
+                0x0000438c                Read_Byte
+ .text.writeDataJy61p
+                0x000043fc       0x54 ./ti/Hardware/bsp_gyro.o
+                0x000043fc                writeDataJy61p
+ .text.jy61pInit
+                0x00004450       0x9c ./ti/Hardware/bsp_gyro.o
+                0x00004450                jy61pInit
+ .text.readDataJy61p
+                0x000044ec       0x88 ./ti/Hardware/bsp_gyro.o
+                0x000044ec                readDataJy61p
+ .text.get_angle
+                0x00004574      0x130 ./ti/Hardware/bsp_gyro.o
+                0x00004574                get_angle
+ .text.Delay_us
+                0x000046a4       0x10 ./ti/System/Delay.o
+                0x000046a4                Delay_us
+ .text.Delay_ms
+                0x000046b4       0x18 ./ti/System/Delay.o
+                0x000046b4                Delay_ms
+ .text.KalmanFilter_Init
+                0x000046cc       0x24 ./ti/System/FILTER.o
+                0x000046cc                KalmanFilter_Init
+ .text.clamp    0x000046f0       0x2c ./ti/System/Other.o
+                0x000046f0                clamp
+ .text.Tran     0x0000471c       0x18 ./ti/System/Other.o
+                0x0000471c                Tran
+ .text.PID_Init
+                0x00004734       0x14 ./ti/System/PID.o
+                0x00004734                PID_Init
+ .text.PIDupdate
+                0x00004748      0x108 ./ti/System/PID.o
+                0x00004748                PIDupdate
+ .text.DL_Common_delayCycles
+                0x00004850        0xc ./ti/driverlib/dl_common.o
+                0x00004850                DL_Common_delayCycles
+ .text.DL_I2C_setClockConfig
+                0x0000485c       0x28 ./ti/driverlib/dl_i2c.o
+                0x0000485c                DL_I2C_setClockConfig
+ .text.DL_Timer_setClockConfig
+                0x00004884       0x1c ./ti/driverlib/dl_timer.o
+                0x00004884                DL_Timer_setClockConfig
+ .text.DL_Timer_setCaptureCompareValue
+                0x000048a0       0x14 ./ti/driverlib/dl_timer.o
+                0x000048a0                DL_Timer_setCaptureCompareValue
+ .text.DL_Timer_setCaptCompUpdateMethod
+                0x000048b4       0x20 ./ti/driverlib/dl_timer.o
+                0x000048b4                DL_Timer_setCaptCompUpdateMethod
+ .text.DL_Timer_setCaptureCompareOutCtl
+                0x000048d4       0x1c ./ti/driverlib/dl_timer.o
+                0x000048d4                DL_Timer_setCaptureCompareOutCtl
+ .text.DL_Timer_initFourCCPWMMode
+                0x000048f0      0x190 ./ti/driverlib/dl_timer.o
+                0x000048f0                DL_Timer_initFourCCPWMMode
+ .text.DL_UART_init
+                0x00004a80       0x48 ./ti/driverlib/dl_uart.o
+                0x00004a80                DL_UART_init
+ .text.DL_UART_setClockConfig
+                0x00004ac8       0x14 ./ti/driverlib/dl_uart.o
+                0x00004ac8                DL_UART_setClockConfig
+ .text.DL_SYSCTL_configSYSPLL
+                0x00004adc      0x10c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+                0x00004adc                DL_SYSCTL_configSYSPLL
+ .text.DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK
+                0x00004be8       0x3c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+                0x00004be8                DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK
+ .text.DL_SYSCTL_setHFCLKSourceHFXTParams
+                0x00004c24       0x80 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+                0x00004c24                DL_SYSCTL_setHFCLKSourceHFXTParams
+ .text.__libc_init_array
+                0x00004ca4       0x44 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+                0x00004ca4                __libc_init_array
+ .text.memcpy   0x00004ce8       0xa4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+                0x00004ce8                memcpy
+ .text.memset   0x00004d8c       0xa8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+                0x00004d8c                memset
+ .text._vsprintf_r
+                0x00004e34       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+                0x00004e34                _vsprintf_r
+ .text.vsprintf
+                0x00004e60       0x18 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+                0x00004e60                vsprintf
+ .text._svfprintf_r
+                0x00004e78     0x1c08 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+                0x00004e78                _svfprintf_r
+ .text.quorem   0x00006a80      0x148 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .text._dtoa_r  0x00006bc8      0xfa0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+                0x00006bc8                _dtoa_r
+ .text._malloc_trim_r
+                0x00007b68       0x9c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+                0x00007b68                _malloc_trim_r
+ .text._free_r  0x00007c04      0x1c4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+                0x00007c04                _free_r
+ .text._localeconv_r
+                0x00007dc8        0x8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+                0x00007dc8                _localeconv_r
+ .text._malloc_r
+                0x00007dd0      0x580 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x00007dd0                _malloc_r
+ .text.memchr   0x00008350       0x74 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+                0x00008350                memchr
+ .text.__malloc_lock
+                0x000083c4       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+                0x000083c4                __malloc_lock
+ .text.__malloc_unlock
+                0x000083d4       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+                0x000083d4                __malloc_unlock
+ .text._Balloc  0x000083e4       0x50 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x000083e4                _Balloc
+ .text._Bfree   0x00008434       0x14 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008434                _Bfree
+ .text.__multadd
+                0x00008448       0x84 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008448                __multadd
+ .text.__hi0bits
+                0x000084cc       0x38 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x000084cc                __hi0bits
+ .text.__lo0bits
+                0x00008504       0x5c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008504                __lo0bits
+ .text.__i2b    0x00008560       0x14 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008560                __i2b
+ .text.__multiply
+                0x00008574      0x18c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008574                __multiply
+ .text.__pow5mult
+                0x00008700       0xc0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008700                __pow5mult
+ .text.__lshift
+                0x000087c0       0xec D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x000087c0                __lshift
+ .text.__mcmp   0x000088ac       0x38 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x000088ac                __mcmp
+ .text.__mdiff  0x000088e4      0x154 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x000088e4                __mdiff
+ .text.__d2b    0x00008a38       0xbc D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00008a38                __d2b
+ .text.frexp    0x00008af4       0x64 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+                0x00008af4                frexp
+ .text._sbrk_r  0x00008b58       0x24 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+                0x00008b58                _sbrk_r
+ .text.strlen   0x00008b7c       0x5c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+                0x00008b7c                strlen
+ .text.strncpy  0x00008bd8       0x6c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+                0x00008bd8                strncpy
+ .text.__ssprint_r
+                0x00008c44      0x114 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+                0x00008c44                __ssprint_r
+ .text._calloc_r
+                0x00008d58       0x5c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+                0x00008d58                _calloc_r
+ .text.__retarget_lock_acquire_recursive
+                0x00008db4        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+                0x00008db4                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x00008db8        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+                0x00008db8                __retarget_lock_release_recursive
+ .text.__ascii_mbtowc
+                0x00008dbc       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+                0x00008dbc                __ascii_mbtowc
+ .text.memmove  0x00008de8       0xb8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+                0x00008de8                memmove
+ .text._realloc_r
+                0x00008ea0      0x358 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+                0x00008ea0                _realloc_r
+ .text.__ascii_wctomb
+                0x000091f8       0x1c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+                0x000091f8                __ascii_wctomb
+ .text.atanf    0x00009214      0x248 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+                0x00009214                atanf
+ .text.fabsf    0x0000945c        0x8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+                0x0000945c                fabsf
+ .text._sbrk    0x00009464       0x1c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+                0x00009464                _sbrk
+                0x00009480                . = ALIGN (0x8)
+ *(.ctors)
+                0x00009480                . = ALIGN (0x8)
+ *(.dtors)
+                0x00009480                . = ALIGN (0x8)
+ *(.init)
+                0x00009480                . = ALIGN (0x8)
+ *(.fini*)
+                0x00009480                . = ALIGN (0x8)
+
+.glue_7         0x00009480        0x0
+ .glue_7        0x00009480        0x0 linker stubs
+
+.glue_7t        0x00009480        0x0
+ .glue_7t       0x00009480        0x0 linker stubs
+
+.vfp11_veneer   0x00009480        0x0
+ .vfp11_veneer  0x00009480        0x0 linker stubs
+
+.v4_bx          0x00009480        0x0
+ .v4_bx         0x00009480        0x0 linker stubs
+
+.iplt           0x00009480        0x0
+ .iplt          0x00009480        0x0 ./empty.o
+
+.ramfunc        0x202000c0        0x0 load address 0x00009480
+                0x00009480                __ramfunct_load__ = LOADADDR (.ramfunc)
+                0x202000c0                __ramfunct_start__ = .
+ *(.ramfunc)
+                0x202000c0                . = ALIGN (0x8)
+                0x202000c0                __ramfunct_end__ = .
+
+.rodata         0x00009480      0x5f8
+ *(.rodata)
+ .rodata        0x00009480       0x80 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+ .rodata        0x00009500       0x40 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+ .rodata        0x00009540       0x40 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+ .rodata        0x00009580       0x40 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+                0x000095c0                . = ALIGN (0x8)
+ *(.rodata.*)
+ .rodata.main   0x000095c0       0x30 ./empty.o
+ .rodata.gMasterClockConfig
+                0x000095f0        0x2 ./ti_msp_dl_config.o
+ *fill*         0x000095f2        0x2 
+ .rodata.gMasterConfig
+                0x000095f4        0xa ./ti_msp_dl_config.o
+ *fill*         0x000095fe        0x2 
+ .rodata.gOLEDClockConfig
+                0x00009600        0x2 ./ti_msp_dl_config.o
+ *fill*         0x00009602        0x2 
+ .rodata.gSYSPLLConfig
+                0x00009604       0x28 ./ti_msp_dl_config.o
+ .rodata.gServo_RollClockConfig
+                0x0000962c        0x3 ./ti_msp_dl_config.o
+ *fill*         0x0000962f        0x1 
+ .rodata.gServo_RollConfig
+                0x00009630        0x8 ./ti_msp_dl_config.o
+ .rodata.gServo_YawClockConfig
+                0x00009638        0x3 ./ti_msp_dl_config.o
+ *fill*         0x0000963b        0x1 
+ .rodata.gServo_YawConfig
+                0x0000963c        0x8 ./ti_msp_dl_config.o
+ .rodata.gVOFAClockConfig
+                0x00009644        0x2 ./ti_msp_dl_config.o
+ *fill*         0x00009646        0x2 
+ .rodata.gVOFAConfig
+                0x00009648        0xa ./ti_msp_dl_config.o
+ *fill*         0x00009652        0x2 
+ .rodata.get_angle.str1.4
+                0x00009654        0xe ./ti/Hardware/bsp_gyro.o
+ *fill*         0x00009662        0x2 
+ .rodata._svfprintf_r.str1.4
+                0x00009664       0x42 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ *fill*         0x000096a6        0x2 
+ .rodata._svfprintf_r
+                0x000096a8      0x16c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .rodata.blanks.7345
+                0x00009814       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .rodata.zeroes.7346
+                0x00009824       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .rodata._dtoa_r.str1.4
+                0x00009834        0xd D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+                                 0x12 (size before relaxing)
+ *fill*         0x00009841        0x7 
+ .rodata.__mprec_bigtens
+                0x00009848       0x28 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00009848                __mprec_bigtens
+ .rodata.__mprec_tens
+                0x00009870       0xc8 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+                0x00009870                __mprec_tens
+ .rodata.p05.6115
+                0x00009938        0xc D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .rodata._setlocale_r.str1.4
+                0x00009944        0xa D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+                                  0xd (size before relaxing)
+ *fill*         0x0000994e        0x2 
+ .rodata.str1.4
+                0x00009950        0x2 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ *fill*         0x00009952        0x2 
+ .rodata._ctype_
+                0x00009954      0x101 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+                0x00009954                _ctype_
+ *fill*         0x00009a55        0x3 
+ .rodata.atanhi
+                0x00009a58       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .rodata.atanlo
+                0x00009a68       0x10 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+                0x00009a78                . = ALIGN (0x8)
+
+.preinit_array  0x00009a78        0x0
+                0x00009a78                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x00009a78                PROVIDE (__preinit_array_end = .)
+
+.init_array     0x00009a78        0x0
+                0x00009a78                . = ALIGN (0x8)
+                0x00009a78                PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                0x00009a78                PROVIDE (__init_array_end = .)
+
+.fini_array     0x00009a78        0x0
+                0x00009a78                . = ALIGN (0x8)
+                [!provide]                PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+                [!provide]                PROVIDE (__fini_array_end = .)
+                0x00009a78                . = ALIGN (0x8)
+
+.ARM.exidx      0x00009a78        0x8
+                0x00009a78                __exidx_start = .
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+ .ARM.exidx     0x00009a78        0x8 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x00009a80                __exidx_end = .
+
+.ARM.extab      0x00009a80        0x0
+                0x00009a80                . = ALIGN (0x8)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ .ARM.extab     0x00009a80        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x00009a80                . = ALIGN (0x8)
+                0x00009a80                __etext = .
+
+.rel.dyn        0x00009a80        0x0
+ .rel.iplt      0x00009a80        0x0 ./empty.o
+
+.data           0x202000c0      0x9b8 load address 0x00009a80
+                0x00009a80                __data_load__ = LOADADDR (.data)
+                0x202000c0                __data_start__ = .
+ *(.data)
+ .data          0x202000c0        0x0 ./empty.o
+ .data          0x202000c0        0x0 ./ti_msp_dl_config.o
+ .data          0x202000c0        0x0 ./startup_mspm0g350x_gcc.o
+ .data          0x202000c0        0x0 ./ti/Hardware/Button.o
+ .data          0x202000c0        0x0 ./ti/Hardware/LED.o
+ .data          0x202000c0        0x0 ./ti/Hardware/MASTER.o
+ .data          0x202000c0        0x0 ./ti/Hardware/OLED.o
+ .data          0x202000c0        0x0 ./ti/Hardware/Servo.o
+ .data          0x202000c0        0x0 ./ti/Hardware/VOFA.o
+ .data          0x202000c0        0x0 ./ti/Hardware/bsp_gyro.o
+ .data          0x202000c0        0x0 ./ti/System/Delay.o
+ .data          0x202000c0        0x0 ./ti/System/FILTER.o
+ .data          0x202000c0        0x0 ./ti/System/Other.o
+ .data          0x202000c0        0x0 ./ti/System/PID.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_adc12.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_aes.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_aesadv.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_common.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_comp.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_crc.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_crcp.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_dac12.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_dma.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_flashctl.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_gpamp.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_gpio.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_i2c.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_iwdt.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_keystorectl.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_lcd.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_lfss.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_mathacl.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_mcan.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_opa.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_rtc.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_rtc_a.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_rtc_b.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_rtc_common.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_scratchpad.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_spi.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_tamperio.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_timer.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_timera.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_timerg.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_trng.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_uart.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_vref.o
+ .data          0x202000c0        0x0 ./ti/driverlib/dl_wwdt.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/dl_factoryregion.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/dl_interrupt.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .data          0x202000c0        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+ .data          0x202000c0        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .data          0x202000c0        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+ *(.data*)
+ .data.XYPacket
+                0x202000c0        0x8 ./ti/Hardware/VOFA.o
+                0x202000c0                XYPacket
+ .data.dt       0x202000c8        0x4 ./ti/System/PID.o
+                0x202000c8                dt
+ .data._impure_ptr
+                0x202000cc        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+                0x202000cc                _impure_ptr
+ .data.impure_data
+                0x202000d0      0x428 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .data.__malloc_av_
+                0x202004f8      0x408 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x202004f8                __malloc_av_
+ .data.__malloc_sbrk_base
+                0x20200900        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200900                __malloc_sbrk_base
+ .data.__malloc_trim_threshold
+                0x20200904        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200904                __malloc_trim_threshold
+ .data.__global_locale
+                0x20200908      0x16c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+                0x20200908                __global_locale
+                0x20200a78                . = ALIGN (0x8)
+ *fill*         0x20200a74        0x4 
+                0x20200a78                __data_end__ = .
+
+.igot.plt       0x20200a78        0x0 load address 0x0000a438
+ .igot.plt      0x20200a78        0x0 ./empty.o
+
+.bss            0x20200a78      0x160
+                0x20200a78                __bss_start__ = .
+ *(.shbss)
+ *(.bss)
+ .bss           0x20200a78        0x0 ./empty.o
+ .bss           0x20200a78        0x0 ./ti_msp_dl_config.o
+ .bss           0x20200a78        0x0 ./startup_mspm0g350x_gcc.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/Button.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/LED.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/MASTER.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/OLED.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/Servo.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/VOFA.o
+ .bss           0x20200a78        0x0 ./ti/Hardware/bsp_gyro.o
+ .bss           0x20200a78        0x0 ./ti/System/Delay.o
+ .bss           0x20200a78        0x0 ./ti/System/FILTER.o
+ .bss           0x20200a78        0x0 ./ti/System/Other.o
+ .bss           0x20200a78        0x0 ./ti/System/PID.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_adc12.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_aes.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_aesadv.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_common.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_comp.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_crc.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_crcp.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_dac12.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_dma.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_flashctl.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_gpamp.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_gpio.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_i2c.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_iwdt.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_keystorectl.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_lcd.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_lfss.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_mathacl.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_mcan.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_opa.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_rtc.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_rtc_a.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_rtc_b.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_rtc_common.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_scratchpad.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_spi.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_tamperio.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_timer.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_timera.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_timerg.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_trng.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_uart.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_vref.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/dl_wwdt.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/dl_factoryregion.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/dl_interrupt.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .bss           0x20200a78        0x0 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+ .bss           0x20200a78        0x0 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .bss           0x20200a78        0x0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+ *(.bss.*)
+ .bss.Angle_Init
+                0x20200a78        0x4 ./empty.o
+                0x20200a78                Angle_Init
+ .bss.Angle_Init_RAW
+                0x20200a7c        0x4 ./empty.o
+                0x20200a7c                Angle_Init_RAW
+ .bss.CAR_Mode_3_Flag
+                0x20200a80        0x1 ./empty.o
+                0x20200a80                CAR_Mode_3_Flag
+ *fill*         0x20200a81        0x3 
+ .bss.Pitch     0x20200a84        0x4 ./empty.o
+                0x20200a84                Pitch
+ .bss.Run_flag  0x20200a88        0x4 ./empty.o
+                0x20200a88                Run_flag
+ .bss.State     0x20200a8c        0x1 ./empty.o
+                0x20200a8c                State
+ .bss.last_Flag
+                0x20200a8d        0x1 ./empty.o
+                0x20200a8d                last_Flag
+ *fill*         0x20200a8e        0x2 
+ .bss.x         0x20200a90        0x4 ./empty.o
+                0x20200a90                x
+ .bss.x_last    0x20200a94        0x4 ./empty.o
+                0x20200a94                x_last
+ .bss.ButtonNum
+                0x20200a98        0x1 ./ti/Hardware/Button.o
+                0x20200a98                ButtonNum
+ .bss.Flag      0x20200a99        0x1 ./ti/Hardware/VOFA.o
+                0x20200a99                Flag
+ *fill*         0x20200a9a        0x2 
+ .bss.PitchPacket
+                0x20200a9c        0x4 ./ti/Hardware/VOFA.o
+                0x20200a9c                PitchPacket
+ .bss.RxState.15856
+                0x20200aa0        0x1 ./ti/Hardware/VOFA.o
+ .bss.pRxPacket.15857
+                0x20200aa1        0x1 ./ti/Hardware/VOFA.o
+ *fill*         0x20200aa2        0x2 
+ .bss.Gyro_Structure
+                0x20200aa4        0xc ./ti/Hardware/bsp_gyro.o
+ .bss.__malloc_current_mallinfo
+                0x20200ab0       0x28 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200ab0                __malloc_current_mallinfo
+ .bss.__malloc_max_sbrked_mem
+                0x20200ad8        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200ad8                __malloc_max_sbrked_mem
+ .bss.__malloc_max_total_mem
+                0x20200adc        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200adc                __malloc_max_total_mem
+ .bss.__malloc_top_pad
+                0x20200ae0        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+                0x20200ae0                __malloc_top_pad
+ .bss.heap_end.4144
+                0x20200ae4        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+ *(COMMON)
+ COMMON         0x20200ae8       0x44 ./ti/Hardware/VOFA.o
+                0x20200ae8                VOFA_RxFlag
+                0x20200aec                VOFA_TxPacket
+                0x20200af0                VOFA_RxPacket
+ *fill*         0x20200b2c        0x4 
+ COMMON         0x20200b30       0x40 ./ti/System/FILTER.o
+                0x20200b30                Kal_Y
+                0x20200b50                Kal_X
+ COMMON         0x20200b70       0x40 ./ti/System/PID.o
+                0x20200b70                YPID
+                0x20200b90                XPID
+ COMMON         0x20200bb0       0x21 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+                0x20200bb0                __lock___atexit_recursive_mutex
+                0x20200bb4                __lock___arc4random_mutex
+                0x20200bb8                __lock___env_recursive_mutex
+                0x20200bbc                __lock___sinit_recursive_mutex
+                0x20200bc0                __lock___malloc_recursive_mutex
+                0x20200bc4                __lock___at_quick_exit_mutex
+                0x20200bc8                __lock___dd_hash_mutex
+                0x20200bcc                __lock___tz_mutex
+                0x20200bd0                __lock___sfp_recursive_mutex
+ *fill*         0x20200bd1        0x3 
+ COMMON         0x20200bd4        0x4 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+                0x20200bd4                errno
+                0x20200bd8                . = ALIGN (0x8)
+                0x20200bd8                __bss_end__ = .
+
+.noinit         0x20200bd8        0x0
+ *(*.noinit*)
+                0x20200bd8                . = ALIGN (0x8)
+
+.heap           0x20200bd8        0x0
+                0x20200bd8                __heap_start__ = .
+                0x20200bd8                end = __heap_start__
+                0x20200bd8                _end = end
+                0x20200bd8                __end = end
+ *(.heap)
+                0x20200bd8                __heap_end__ = .
+                0x20200bd8                __HeapLimit = __heap_end__
+
+.stack          0x20200bd8        0x0
+                0x20200bd8                _stack = .
+ *(.stack)
+
+.BCRConfig
+ *(.BCRConfig)
+
+.BSLConfig
+ *(.BSLConfig)
+                0x20208000                __StackTop = (ORIGIN (REGION_STACK) + LENGTH (REGION_STACK))
+                [!provide]                PROVIDE (__stack = __StackTop)
+LOAD D:/Ti/CCS/mspm0_sdk_2_04_00_06/source\ti/driverlib/lib/gcc/m0p/mspm0g1x0x_g3x0x/driverlib.a
+LOAD D:/Ti/CCS/mspm0_sdk_2_04_00_06/source/ti/driverlib/lib/gcc/m0p/mspm0g1x0x_g3x0x\driverlib.a
+LOAD d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a
+START GROUP
+LOAD d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libg.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a
+END GROUP
+START GROUP
+LOAD d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a
+LOAD D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a
+END GROUP
+OUTPUT(servo.out elf32-littlearm)
+
+.debug_info     0x00000000   0x123879
+ .debug_info    0x00000000     0x6261 ./empty.o
+ .debug_info    0x00006261     0x805b ./ti_msp_dl_config.o
+ .debug_info    0x0000e2bc      0x1bc ./startup_mspm0g350x_gcc.o
+ .debug_info    0x0000e478     0x6424 ./ti/Hardware/Button.o
+ .debug_info    0x0001489c     0x5f56 ./ti/Hardware/LED.o
+ .debug_info    0x0001a7f2     0x668d ./ti/Hardware/MASTER.o
+ .debug_info    0x00020e7f     0x6e06 ./ti/Hardware/OLED.o
+ .debug_info    0x00027c85     0x614e ./ti/Hardware/Servo.o
+ .debug_info    0x0002ddd3     0x687a ./ti/Hardware/VOFA.o
+ .debug_info    0x0003464d     0x6a13 ./ti/Hardware/bsp_gyro.o
+ .debug_info    0x0003b060     0x5f11 ./ti/System/Delay.o
+ .debug_info    0x00040f71      0x144 ./ti/System/FILTER.o
+ .debug_info    0x000410b5     0x5f7e ./ti/System/Other.o
+ .debug_info    0x00047033      0x1f3 ./ti/System/PID.o
+ .debug_info    0x00047226     0x6105 ./ti/driverlib/dl_adc12.o
+ .debug_info    0x0004d32b     0x607c ./ti/driverlib/dl_aes.o
+ .debug_info    0x000533a7     0x55ca ./ti/driverlib/dl_aesadv.o
+ .debug_info    0x00058971     0x5601 ./ti/driverlib/dl_common.o
+ .debug_info    0x0005df72     0x55ca ./ti/driverlib/dl_comp.o
+ .debug_info    0x0006353c     0x5af7 ./ti/driverlib/dl_crc.o
+ .debug_info    0x00069033     0x55ca ./ti/driverlib/dl_crcp.o
+ .debug_info    0x0006e5fd     0x5eaf ./ti/driverlib/dl_dac12.o
+ .debug_info    0x000744ac     0x59d1 ./ti/driverlib/dl_dma.o
+ .debug_info    0x00079e7d     0x9cbd ./ti/driverlib/dl_flashctl.o
+ .debug_info    0x00083b3a     0x55ca ./ti/driverlib/dl_gpamp.o
+ .debug_info    0x00089104     0x55ca ./ti/driverlib/dl_gpio.o
+ .debug_info    0x0008e6ce     0x5f51 ./ti/driverlib/dl_i2c.o
+ .debug_info    0x0009461f     0x55ca ./ti/driverlib/dl_iwdt.o
+ .debug_info    0x00099be9     0x55ca ./ti/driverlib/dl_keystorectl.o
+ .debug_info    0x0009f1b3     0x55ca ./ti/driverlib/dl_lcd.o
+ .debug_info    0x000a477d     0x55ca ./ti/driverlib/dl_lfss.o
+ .debug_info    0x000a9d47     0x5898 ./ti/driverlib/dl_mathacl.o
+ .debug_info    0x000af5df     0xaf45 ./ti/driverlib/dl_mcan.o
+ .debug_info    0x000ba524     0x586d ./ti/driverlib/dl_opa.o
+ .debug_info    0x000bfd91     0x55ca ./ti/driverlib/dl_rtc.o
+ .debug_info    0x000c535b     0x55ca ./ti/driverlib/dl_rtc_a.o
+ .debug_info    0x000ca925     0x55ca ./ti/driverlib/dl_rtc_b.o
+ .debug_info    0x000cfeef     0x73d1 ./ti/driverlib/dl_rtc_common.o
+ .debug_info    0x000d72c0     0x55ca ./ti/driverlib/dl_scratchpad.o
+ .debug_info    0x000dc88a     0x6604 ./ti/driverlib/dl_spi.o
+ .debug_info    0x000e2e8e     0x55ca ./ti/driverlib/dl_tamperio.o
+ .debug_info    0x000e8458     0x8b8f ./ti/driverlib/dl_timer.o
+ .debug_info    0x000f0fe7     0x55d1 ./ti/driverlib/dl_timera.o
+ .debug_info    0x000f65b8     0x55d1 ./ti/driverlib/dl_timerg.o
+ .debug_info    0x000fbb89     0x5810 ./ti/driverlib/dl_trng.o
+ .debug_info    0x00101399     0x65fc ./ti/driverlib/dl_uart.o
+ .debug_info    0x00107995     0x57f6 ./ti/driverlib/dl_vref.o
+ .debug_info    0x0010d18b     0x55ca ./ti/driverlib/dl_wwdt.o
+ .debug_info    0x00112755     0x55ca ./ti/driverlib/m0p/dl_factoryregion.o
+ .debug_info    0x00117d1f     0x5712 ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_info    0x0011d431       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .debug_info    0x0011d495       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .debug_info    0x0011d4f9     0x618c ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .debug_info    0x00123685       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .debug_info    0x001236e9       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .debug_info    0x0012374d       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .debug_info    0x001237b1       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .debug_info    0x00123815       0x64 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+
+.debug_abbrev   0x00000000     0x728f
+ .debug_abbrev  0x00000000      0x2a7 ./empty.o
+ .debug_abbrev  0x000002a7      0x432 ./ti_msp_dl_config.o
+ .debug_abbrev  0x000006d9       0xe7 ./startup_mspm0g350x_gcc.o
+ .debug_abbrev  0x000007c0      0x2be ./ti/Hardware/Button.o
+ .debug_abbrev  0x00000a7e      0x23a ./ti/Hardware/LED.o
+ .debug_abbrev  0x00000cb8      0x3e2 ./ti/Hardware/MASTER.o
+ .debug_abbrev  0x0000109a      0x48f ./ti/Hardware/OLED.o
+ .debug_abbrev  0x00001529      0x307 ./ti/Hardware/Servo.o
+ .debug_abbrev  0x00001830      0x3f7 ./ti/Hardware/VOFA.o
+ .debug_abbrev  0x00001c27      0x42e ./ti/Hardware/bsp_gyro.o
+ .debug_abbrev  0x00002055      0x217 ./ti/System/Delay.o
+ .debug_abbrev  0x0000226c       0xef ./ti/System/FILTER.o
+ .debug_abbrev  0x0000235b      0x258 ./ti/System/Other.o
+ .debug_abbrev  0x000025b3      0x12d ./ti/System/PID.o
+ .debug_abbrev  0x000026e0      0x2e5 ./ti/driverlib/dl_adc12.o
+ .debug_abbrev  0x000029c5      0x324 ./ti/driverlib/dl_aes.o
+ .debug_abbrev  0x00002ce9      0x12b ./ti/driverlib/dl_aesadv.o
+ .debug_abbrev  0x00002e14      0x166 ./ti/driverlib/dl_common.o
+ .debug_abbrev  0x00002f7a      0x12b ./ti/driverlib/dl_comp.o
+ .debug_abbrev  0x000030a5      0x29a ./ti/driverlib/dl_crc.o
+ .debug_abbrev  0x0000333f      0x12b ./ti/driverlib/dl_crcp.o
+ .debug_abbrev  0x0000346a      0x2b9 ./ti/driverlib/dl_dac12.o
+ .debug_abbrev  0x00003723      0x269 ./ti/driverlib/dl_dma.o
+ .debug_abbrev  0x0000398c      0x479 ./ti/driverlib/dl_flashctl.o
+ .debug_abbrev  0x00003e05      0x12b ./ti/driverlib/dl_gpamp.o
+ .debug_abbrev  0x00003f30      0x12b ./ti/driverlib/dl_gpio.o
+ .debug_abbrev  0x0000405b      0x2de ./ti/driverlib/dl_i2c.o
+ .debug_abbrev  0x00004339      0x12b ./ti/driverlib/dl_iwdt.o
+ .debug_abbrev  0x00004464      0x12b ./ti/driverlib/dl_keystorectl.o
+ .debug_abbrev  0x0000458f      0x12b ./ti/driverlib/dl_lcd.o
+ .debug_abbrev  0x000046ba      0x12b ./ti/driverlib/dl_lfss.o
+ .debug_abbrev  0x000047e5      0x21e ./ti/driverlib/dl_mathacl.o
+ .debug_abbrev  0x00004a03      0x35c ./ti/driverlib/dl_mcan.o
+ .debug_abbrev  0x00004d5f      0x280 ./ti/driverlib/dl_opa.o
+ .debug_abbrev  0x00004fdf      0x12b ./ti/driverlib/dl_rtc.o
+ .debug_abbrev  0x0000510a      0x12b ./ti/driverlib/dl_rtc_a.o
+ .debug_abbrev  0x00005235      0x12b ./ti/driverlib/dl_rtc_b.o
+ .debug_abbrev  0x00005360      0x32a ./ti/driverlib/dl_rtc_common.o
+ .debug_abbrev  0x0000568a      0x12b ./ti/driverlib/dl_scratchpad.o
+ .debug_abbrev  0x000057b5      0x3a4 ./ti/driverlib/dl_spi.o
+ .debug_abbrev  0x00005b59      0x12b ./ti/driverlib/dl_tamperio.o
+ .debug_abbrev  0x00005c84      0x3dd ./ti/driverlib/dl_timer.o
+ .debug_abbrev  0x00006061      0x12b ./ti/driverlib/dl_timera.o
+ .debug_abbrev  0x0000618c      0x12b ./ti/driverlib/dl_timerg.o
+ .debug_abbrev  0x000062b7      0x266 ./ti/driverlib/dl_trng.o
+ .debug_abbrev  0x0000651d      0x39e ./ti/driverlib/dl_uart.o
+ .debug_abbrev  0x000068bb      0x17c ./ti/driverlib/dl_vref.o
+ .debug_abbrev  0x00006a37      0x12b ./ti/driverlib/dl_wwdt.o
+ .debug_abbrev  0x00006b62      0x12b ./ti/driverlib/m0p/dl_factoryregion.o
+ .debug_abbrev  0x00006c8d      0x1c2 ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_abbrev  0x00006e4f       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .debug_abbrev  0x00006e75       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .debug_abbrev  0x00006e9b      0x336 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .debug_abbrev  0x000071d1       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .debug_abbrev  0x000071f7       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .debug_abbrev  0x0000721d       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .debug_abbrev  0x00007243       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .debug_abbrev  0x00007269       0x26 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+
+.debug_loc      0x00000000     0xb725
+ .debug_loc     0x00000000       0xdf ./empty.o
+ .debug_loc     0x000000df       0x26 ./ti_msp_dl_config.o
+ .debug_loc     0x00000105       0x13 ./startup_mspm0g350x_gcc.o
+ .debug_loc     0x00000118      0x149 ./ti/Hardware/MASTER.o
+ .debug_loc     0x00000261      0xfc5 ./ti/Hardware/OLED.o
+ .debug_loc     0x00001226       0x5f ./ti/Hardware/Servo.o
+ .debug_loc     0x00001285      0x1cf ./ti/Hardware/VOFA.o
+ .debug_loc     0x00001454      0x244 ./ti/Hardware/bsp_gyro.o
+ .debug_loc     0x00001698       0x4f ./ti/System/Delay.o
+ .debug_loc     0x000016e7       0x85 ./ti/System/FILTER.o
+ .debug_loc     0x0000176c      0x106 ./ti/System/Other.o
+ .debug_loc     0x00001872       0xc3 ./ti/System/PID.o
+ .debug_loc     0x00001935       0x4d ./ti/driverlib/dl_adc12.o
+ .debug_loc     0x00001982      0x54a ./ti/driverlib/dl_aes.o
+ .debug_loc     0x00001ecc      0x357 ./ti/driverlib/dl_crc.o
+ .debug_loc     0x00002223      0x1f8 ./ti/driverlib/dl_dac12.o
+ .debug_loc     0x0000241b      0x13b ./ti/driverlib/dl_dma.o
+ .debug_loc     0x00002556     0x3620 ./ti/driverlib/dl_flashctl.o
+ .debug_loc     0x00005b76      0x32e ./ti/driverlib/dl_i2c.o
+ .debug_loc     0x00005ea4       0x8c ./ti/driverlib/dl_mathacl.o
+ .debug_loc     0x00005f30     0x23bb ./ti/driverlib/dl_mcan.o
+ .debug_loc     0x000082eb      0x126 ./ti/driverlib/dl_opa.o
+ .debug_loc     0x00008411      0xf78 ./ti/driverlib/dl_rtc_common.o
+ .debug_loc     0x00009389      0x660 ./ti/driverlib/dl_spi.o
+ .debug_loc     0x000099e9     0x15e6 ./ti/driverlib/dl_timer.o
+ .debug_loc     0x0000afcf       0x5b ./ti/driverlib/dl_trng.o
+ .debug_loc     0x0000b02a      0x530 ./ti/driverlib/dl_uart.o
+ .debug_loc     0x0000b55a       0x39 ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_loc     0x0000b593      0x192 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+
+.debug_aranges  0x00000000     0x1180
+ .debug_aranges
+                0x00000000       0x30 ./empty.o
+ .debug_aranges
+                0x00000030       0x68 ./ti_msp_dl_config.o
+ .debug_aranges
+                0x00000098       0x30 ./startup_mspm0g350x_gcc.o
+ .debug_aranges
+                0x000000c8       0x28 ./ti/Hardware/Button.o
+ .debug_aranges
+                0x000000f0       0x28 ./ti/Hardware/LED.o
+ .debug_aranges
+                0x00000118       0x58 ./ti/Hardware/MASTER.o
+ .debug_aranges
+                0x00000170       0xa8 ./ti/Hardware/OLED.o
+ .debug_aranges
+                0x00000218       0x30 ./ti/Hardware/Servo.o
+ .debug_aranges
+                0x00000248       0x60 ./ti/Hardware/VOFA.o
+ .debug_aranges
+                0x000002a8       0x68 ./ti/Hardware/bsp_gyro.o
+ .debug_aranges
+                0x00000310       0x30 ./ti/System/Delay.o
+ .debug_aranges
+                0x00000340       0x28 ./ti/System/FILTER.o
+ .debug_aranges
+                0x00000368       0x30 ./ti/System/Other.o
+ .debug_aranges
+                0x00000398       0x28 ./ti/System/PID.o
+ .debug_aranges
+                0x000003c0       0x28 ./ti/driverlib/dl_adc12.o
+ .debug_aranges
+                0x000003e8       0x88 ./ti/driverlib/dl_aes.o
+ .debug_aranges
+                0x00000470       0x18 ./ti/driverlib/dl_aesadv.o
+ .debug_aranges
+                0x00000488       0x20 ./ti/driverlib/dl_common.o
+ .debug_aranges
+                0x000004a8       0x18 ./ti/driverlib/dl_comp.o
+ .debug_aranges
+                0x000004c0       0x38 ./ti/driverlib/dl_crc.o
+ .debug_aranges
+                0x000004f8       0x18 ./ti/driverlib/dl_crcp.o
+ .debug_aranges
+                0x00000510       0x48 ./ti/driverlib/dl_dac12.o
+ .debug_aranges
+                0x00000558       0x20 ./ti/driverlib/dl_dma.o
+ .debug_aranges
+                0x00000578      0x270 ./ti/driverlib/dl_flashctl.o
+ .debug_aranges
+                0x000007e8       0x18 ./ti/driverlib/dl_gpamp.o
+ .debug_aranges
+                0x00000800       0x18 ./ti/driverlib/dl_gpio.o
+ .debug_aranges
+                0x00000818       0x78 ./ti/driverlib/dl_i2c.o
+ .debug_aranges
+                0x00000890       0x18 ./ti/driverlib/dl_iwdt.o
+ .debug_aranges
+                0x000008a8       0x18 ./ti/driverlib/dl_keystorectl.o
+ .debug_aranges
+                0x000008c0       0x18 ./ti/driverlib/dl_lcd.o
+ .debug_aranges
+                0x000008d8       0x18 ./ti/driverlib/dl_lfss.o
+ .debug_aranges
+                0x000008f0       0x20 ./ti/driverlib/dl_mathacl.o
+ .debug_aranges
+                0x00000910      0x270 ./ti/driverlib/dl_mcan.o
+ .debug_aranges
+                0x00000b80       0x28 ./ti/driverlib/dl_opa.o
+ .debug_aranges
+                0x00000ba8       0x18 ./ti/driverlib/dl_rtc.o
+ .debug_aranges
+                0x00000bc0       0x18 ./ti/driverlib/dl_rtc_a.o
+ .debug_aranges
+                0x00000bd8       0x18 ./ti/driverlib/dl_rtc_b.o
+ .debug_aranges
+                0x00000bf0       0x68 ./ti/driverlib/dl_rtc_common.o
+ .debug_aranges
+                0x00000c58       0x18 ./ti/driverlib/dl_scratchpad.o
+ .debug_aranges
+                0x00000c70       0xd0 ./ti/driverlib/dl_spi.o
+ .debug_aranges
+                0x00000d40       0x18 ./ti/driverlib/dl_tamperio.o
+ .debug_aranges
+                0x00000d58      0x190 ./ti/driverlib/dl_timer.o
+ .debug_aranges
+                0x00000ee8       0x18 ./ti/driverlib/dl_timera.o
+ .debug_aranges
+                0x00000f00       0x18 ./ti/driverlib/dl_timerg.o
+ .debug_aranges
+                0x00000f18       0x28 ./ti/driverlib/dl_trng.o
+ .debug_aranges
+                0x00000f40       0x98 ./ti/driverlib/dl_uart.o
+ .debug_aranges
+                0x00000fd8       0x30 ./ti/driverlib/dl_vref.o
+ .debug_aranges
+                0x00001008       0x18 ./ti/driverlib/dl_wwdt.o
+ .debug_aranges
+                0x00001020       0x18 ./ti/driverlib/m0p/dl_factoryregion.o
+ .debug_aranges
+                0x00001038       0x28 ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_aranges
+                0x00001060       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .debug_aranges
+                0x00001078       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .debug_aranges
+                0x00001090       0x78 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .debug_aranges
+                0x00001108       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .debug_aranges
+                0x00001120       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .debug_aranges
+                0x00001138       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .debug_aranges
+                0x00001150       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .debug_aranges
+                0x00001168       0x18 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+
+.debug_ranges   0x00000000     0x6420
+ .debug_ranges  0x00000000       0xb0 ./empty.o
+ .debug_ranges  0x000000b0      0x518 ./ti_msp_dl_config.o
+ .debug_ranges  0x000005c8       0x20 ./startup_mspm0g350x_gcc.o
+ .debug_ranges  0x000005e8      0x150 ./ti/Hardware/Button.o
+ .debug_ranges  0x00000738       0x48 ./ti/Hardware/LED.o
+ .debug_ranges  0x00000780      0x218 ./ti/Hardware/MASTER.o
+ .debug_ranges  0x00000998      0x320 ./ti/Hardware/OLED.o
+ .debug_ranges  0x00000cb8       0x38 ./ti/Hardware/Servo.o
+ .debug_ranges  0x00000cf0      0x310 ./ti/Hardware/VOFA.o
+ .debug_ranges  0x00001000      0x460 ./ti/Hardware/bsp_gyro.o
+ .debug_ranges  0x00001460       0x20 ./ti/System/Delay.o
+ .debug_ranges  0x00001480       0x18 ./ti/System/FILTER.o
+ .debug_ranges  0x00001498       0x20 ./ti/System/Other.o
+ .debug_ranges  0x000014b8       0x18 ./ti/System/PID.o
+ .debug_ranges  0x000014d0       0x40 ./ti/driverlib/dl_adc12.o
+ .debug_ranges  0x00001510      0x1a8 ./ti/driverlib/dl_aes.o
+ .debug_ranges  0x000016b8       0x10 ./ti/driverlib/dl_common.o
+ .debug_ranges  0x000016c8      0x138 ./ti/driverlib/dl_crc.o
+ .debug_ranges  0x00001800      0x220 ./ti/driverlib/dl_dac12.o
+ .debug_ranges  0x00001a20       0x48 ./ti/driverlib/dl_dma.o
+ .debug_ranges  0x00001a68     0x17c0 ./ti/driverlib/dl_flashctl.o
+ .debug_ranges  0x00003228      0x300 ./ti/driverlib/dl_i2c.o
+ .debug_ranges  0x00003528       0x10 ./ti/driverlib/dl_mathacl.o
+ .debug_ranges  0x00003538     0x11a8 ./ti/driverlib/dl_mcan.o
+ .debug_ranges  0x000046e0       0xd8 ./ti/driverlib/dl_opa.o
+ .debug_ranges  0x000047b8      0x798 ./ti/driverlib/dl_rtc_common.o
+ .debug_ranges  0x00004f50      0x498 ./ti/driverlib/dl_spi.o
+ .debug_ranges  0x000053e8      0x870 ./ti/driverlib/dl_timer.o
+ .debug_ranges  0x00005c58       0x18 ./ti/driverlib/dl_trng.o
+ .debug_ranges  0x00005c70      0x370 ./ti/driverlib/dl_uart.o
+ .debug_ranges  0x00005fe0       0x20 ./ti/driverlib/dl_vref.o
+ .debug_ranges  0x00006000       0x18 ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_ranges  0x00006018      0x408 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+
+.debug_line     0x00000000    0x1b10c
+ .debug_line    0x00000000      0x8fd ./empty.o
+ .debug_line    0x000008fd      0xf7f ./ti_msp_dl_config.o
+ .debug_line    0x0000187c      0x1d7 ./startup_mspm0g350x_gcc.o
+ .debug_line    0x00001a53      0x769 ./ti/Hardware/Button.o
+ .debug_line    0x000021bc      0x471 ./ti/Hardware/LED.o
+ .debug_line    0x0000262d      0x813 ./ti/Hardware/MASTER.o
+ .debug_line    0x00002e40     0x115c ./ti/Hardware/OLED.o
+ .debug_line    0x00003f9c      0x58d ./ti/Hardware/Servo.o
+ .debug_line    0x00004529      0x9f1 ./ti/Hardware/VOFA.o
+ .debug_line    0x00004f1a      0xd68 ./ti/Hardware/bsp_gyro.o
+ .debug_line    0x00005c82      0x42d ./ti/System/Delay.o
+ .debug_line    0x000060af       0xdf ./ti/System/FILTER.o
+ .debug_line    0x0000618e      0x454 ./ti/System/Other.o
+ .debug_line    0x000065e2      0x193 ./ti/System/PID.o
+ .debug_line    0x00006775      0x4fe ./ti/driverlib/dl_adc12.o
+ .debug_line    0x00006c73      0x89b ./ti/driverlib/dl_aes.o
+ .debug_line    0x0000750e      0x33e ./ti/driverlib/dl_aesadv.o
+ .debug_line    0x0000784c      0x37a ./ti/driverlib/dl_common.o
+ .debug_line    0x00007bc6      0x33e ./ti/driverlib/dl_comp.o
+ .debug_line    0x00007f04      0x62c ./ti/driverlib/dl_crc.o
+ .debug_line    0x00008530      0x33e ./ti/driverlib/dl_crcp.o
+ .debug_line    0x0000886e      0x777 ./ti/driverlib/dl_dac12.o
+ .debug_line    0x00008fe5      0x430 ./ti/driverlib/dl_dma.o
+ .debug_line    0x00009415     0x3286 ./ti/driverlib/dl_flashctl.o
+ .debug_line    0x0000c69b      0x33e ./ti/driverlib/dl_gpamp.o
+ .debug_line    0x0000c9d9      0x33e ./ti/driverlib/dl_gpio.o
+ .debug_line    0x0000cd17      0x951 ./ti/driverlib/dl_i2c.o
+ .debug_line    0x0000d668      0x33e ./ti/driverlib/dl_iwdt.o
+ .debug_line    0x0000d9a6      0x33e ./ti/driverlib/dl_keystorectl.o
+ .debug_line    0x0000dce4      0x33e ./ti/driverlib/dl_lcd.o
+ .debug_line    0x0000e022      0x33e ./ti/driverlib/dl_lfss.o
+ .debug_line    0x0000e360      0x402 ./ti/driverlib/dl_mathacl.o
+ .debug_line    0x0000e762     0x3af2 ./ti/driverlib/dl_mcan.o
+ .debug_line    0x00012254      0x526 ./ti/driverlib/dl_opa.o
+ .debug_line    0x0001277a      0x33e ./ti/driverlib/dl_rtc.o
+ .debug_line    0x00012ab8      0x33e ./ti/driverlib/dl_rtc_a.o
+ .debug_line    0x00012df6      0x33e ./ti/driverlib/dl_rtc_b.o
+ .debug_line    0x00013134     0x119f ./ti/driverlib/dl_rtc_common.o
+ .debug_line    0x000142d3      0x33e ./ti/driverlib/dl_scratchpad.o
+ .debug_line    0x00014611      0xe34 ./ti/driverlib/dl_spi.o
+ .debug_line    0x00015445      0x33e ./ti/driverlib/dl_tamperio.o
+ .debug_line    0x00015783     0x2424 ./ti/driverlib/dl_timer.o
+ .debug_line    0x00017ba7      0x33e ./ti/driverlib/dl_timera.o
+ .debug_line    0x00017ee5      0x33e ./ti/driverlib/dl_timerg.o
+ .debug_line    0x00018223      0x4a5 ./ti/driverlib/dl_trng.o
+ .debug_line    0x000186c8      0xdcf ./ti/driverlib/dl_uart.o
+ .debug_line    0x00019497      0x435 ./ti/driverlib/dl_vref.o
+ .debug_line    0x000198cc      0x33e ./ti/driverlib/dl_wwdt.o
+ .debug_line    0x00019c0a      0x33e ./ti/driverlib/m0p/dl_factoryregion.o
+ .debug_line    0x00019f48      0x43a ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_line    0x0001a382       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .debug_line    0x0001a39f       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .debug_line    0x0001a3bc      0xcbf ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .debug_line    0x0001b07b       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .debug_line    0x0001b098       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .debug_line    0x0001b0b5       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .debug_line    0x0001b0d2       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .debug_line    0x0001b0ef       0x1d ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+
+.debug_str      0x00000000     0xcbf9
+ .debug_str     0x00000000     0x1e9a ./empty.o
+                               0x1fe6 (size before relaxing)
+ .debug_str     0x00001e9a     0x2146 ./ti_msp_dl_config.o
+                               0x4008 (size before relaxing)
+ .debug_str     0x00003fe0      0x141 ./startup_mspm0g350x_gcc.o
+                                0x2d0 (size before relaxing)
+ .debug_str     0x00004121       0x43 ./ti/Hardware/Button.o
+                               0x241e (size before relaxing)
+ .debug_str     0x00004164       0x28 ./ti/Hardware/LED.o
+                               0x1ef7 (size before relaxing)
+ .debug_str     0x0000418c      0x387 ./ti/Hardware/MASTER.o
+                               0x24f5 (size before relaxing)
+ .debug_str     0x00004513      0x286 ./ti/Hardware/OLED.o
+                               0x217e (size before relaxing)
+ .debug_str     0x00004799       0x57 ./ti/Hardware/Servo.o
+                               0x1feb (size before relaxing)
+ .debug_str     0x000047f0       0xc1 ./ti/Hardware/VOFA.o
+                               0x2524 (size before relaxing)
+ .debug_str     0x000048b1      0x11f ./ti/Hardware/bsp_gyro.o
+                               0x23d6 (size before relaxing)
+ .debug_str     0x000049d0       0x2f ./ti/System/Delay.o
+                               0x1ed2 (size before relaxing)
+ .debug_str     0x000049ff       0x4a ./ti/System/FILTER.o
+                                0x16d (size before relaxing)
+ .debug_str     0x00004a49       0x31 ./ti/System/Other.o
+                               0x1ee2 (size before relaxing)
+ .debug_str     0x00004a7a       0x3d ./ti/System/PID.o
+                                0x215 (size before relaxing)
+ .debug_str     0x00004ab7      0x2d3 ./ti/driverlib/dl_adc12.o
+                               0x21a5 (size before relaxing)
+ .debug_str     0x00004d8a      0x382 ./ti/driverlib/dl_aes.o
+                               0x1e2e (size before relaxing)
+ .debug_str     0x0000510c       0x1c ./ti/driverlib/dl_aesadv.o
+                               0x1a8e (size before relaxing)
+ .debug_str     0x00005128       0x41 ./ti/driverlib/dl_common.o
+                               0x1ab3 (size before relaxing)
+ .debug_str     0x00005169       0x1a ./ti/driverlib/dl_comp.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x00005183      0x11e ./ti/driverlib/dl_crc.o
+                               0x1bb8 (size before relaxing)
+ .debug_str     0x000052a1       0x1a ./ti/driverlib/dl_crcp.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x000052bb      0x70f ./ti/driverlib/dl_dac12.o
+                               0x21e6 (size before relaxing)
+ .debug_str     0x000059ca      0x36f ./ti/driverlib/dl_dma.o
+                               0x1e13 (size before relaxing)
+ .debug_str     0x00005d39     0x11de ./ti/driverlib/dl_flashctl.o
+                               0x2cae (size before relaxing)
+ .debug_str     0x00006f17       0x1b ./ti/driverlib/dl_gpamp.o
+                               0x1a8d (size before relaxing)
+ .debug_str     0x00006f32       0x1a ./ti/driverlib/dl_gpio.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x00006f4c      0x375 ./ti/driverlib/dl_i2c.o
+                               0x1f6c (size before relaxing)
+ .debug_str     0x000072c1       0x1a ./ti/driverlib/dl_iwdt.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x000072db       0x21 ./ti/driverlib/dl_keystorectl.o
+                               0x1a93 (size before relaxing)
+ .debug_str     0x000072fc       0x19 ./ti/driverlib/dl_lcd.o
+                               0x1a8b (size before relaxing)
+ .debug_str     0x00007315       0x1a ./ti/driverlib/dl_lfss.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x0000732f      0x4e2 ./ti/driverlib/dl_mathacl.o
+                               0x1f54 (size before relaxing)
+ .debug_str     0x00007811     0x13e7 ./ti/driverlib/dl_mcan.o
+                               0x2f33 (size before relaxing)
+ .debug_str     0x00008bf8       0xec ./ti/driverlib/dl_opa.o
+                               0x1b77 (size before relaxing)
+ .debug_str     0x00008ce4       0x19 ./ti/driverlib/dl_rtc.o
+                               0x1a8b (size before relaxing)
+ .debug_str     0x00008cfd       0x1b ./ti/driverlib/dl_rtc_a.o
+                               0x1a8d (size before relaxing)
+ .debug_str     0x00008d18       0x1b ./ti/driverlib/dl_rtc_b.o
+                               0x1a8d (size before relaxing)
+ .debug_str     0x00008d33      0xf70 ./ti/driverlib/dl_rtc_common.o
+                               0x2a2d (size before relaxing)
+ .debug_str     0x00009ca3       0x20 ./ti/driverlib/dl_scratchpad.o
+                               0x1a92 (size before relaxing)
+ .debug_str     0x00009cc3      0x872 ./ti/driverlib/dl_spi.o
+                               0x23dd (size before relaxing)
+ .debug_str     0x0000a535       0x1e ./ti/driverlib/dl_tamperio.o
+                               0x1a90 (size before relaxing)
+ .debug_str     0x0000a553     0x155c ./ti/driverlib/dl_timer.o
+                               0x3456 (size before relaxing)
+ .debug_str     0x0000baaf       0x1c ./ti/driverlib/dl_timera.o
+                               0x1a94 (size before relaxing)
+ .debug_str     0x0000bacb       0x1c ./ti/driverlib/dl_timerg.o
+                               0x1a94 (size before relaxing)
+ .debug_str     0x0000bae7      0x190 ./ti/driverlib/dl_trng.o
+                               0x1c52 (size before relaxing)
+ .debug_str     0x0000bc77      0x365 ./ti/driverlib/dl_uart.o
+                               0x2427 (size before relaxing)
+ .debug_str     0x0000bfdc      0x25f ./ti/driverlib/dl_vref.o
+                               0x1ced (size before relaxing)
+ .debug_str     0x0000c23b       0x1a ./ti/driverlib/dl_wwdt.o
+                               0x1a8c (size before relaxing)
+ .debug_str     0x0000c255       0x27 ./ti/driverlib/m0p/dl_factoryregion.o
+                               0x1a99 (size before relaxing)
+ .debug_str     0x0000c27c       0x9e ./ti/driverlib/m0p/dl_interrupt.o
+                               0x1b35 (size before relaxing)
+ .debug_str     0x0000c31a       0x38 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+                                0x1b3 (size before relaxing)
+ .debug_str     0x0000c352       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+                                0x1ad (size before relaxing)
+ .debug_str     0x0000c384      0x76f ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+                               0x264a (size before relaxing)
+ .debug_str     0x0000caf3       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+                                0x1ad (size before relaxing)
+ .debug_str     0x0000cb25       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+                                0x1ad (size before relaxing)
+ .debug_str     0x0000cb57       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+                                0x1ad (size before relaxing)
+ .debug_str     0x0000cb89       0x38 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+                                0x1b3 (size before relaxing)
+ .debug_str     0x0000cbc1       0x38 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+                                0x1b3 (size before relaxing)
+
+.comment        0x00000000       0x79
+ .comment       0x00000000       0x79 ./empty.o
+                                 0x7a (size before relaxing)
+ .comment       0x00000079       0x7a ./ti_msp_dl_config.o
+ .comment       0x00000079       0x7a ./startup_mspm0g350x_gcc.o
+ .comment       0x00000079       0x7a ./ti/Hardware/Button.o
+ .comment       0x00000079       0x7a ./ti/Hardware/LED.o
+ .comment       0x00000079       0x7a ./ti/Hardware/MASTER.o
+ .comment       0x00000079       0x7a ./ti/Hardware/OLED.o
+ .comment       0x00000079       0x7a ./ti/Hardware/Servo.o
+ .comment       0x00000079       0x7a ./ti/Hardware/VOFA.o
+ .comment       0x00000079       0x7a ./ti/Hardware/bsp_gyro.o
+ .comment       0x00000079       0x7a ./ti/System/Delay.o
+ .comment       0x00000079       0x7a ./ti/System/FILTER.o
+ .comment       0x00000079       0x7a ./ti/System/Other.o
+ .comment       0x00000079       0x7a ./ti/System/PID.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_adc12.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_aes.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_aesadv.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_common.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_comp.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_crc.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_crcp.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_dac12.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_dma.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_flashctl.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_gpamp.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_gpio.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_i2c.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_iwdt.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_keystorectl.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_lcd.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_lfss.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_mathacl.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_mcan.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_opa.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_rtc.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_rtc_a.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_rtc_b.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_rtc_common.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_scratchpad.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_spi.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_tamperio.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_timer.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_timera.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_timerg.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_trng.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_uart.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_vref.o
+ .comment       0x00000079       0x7a ./ti/driverlib/dl_wwdt.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/dl_factoryregion.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/dl_interrupt.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .comment       0x00000079       0x7a ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x2b ./empty.o
+ .ARM.attributes
+                0x0000002b       0x2b ./ti_msp_dl_config.o
+ .ARM.attributes
+                0x00000056       0x2b ./startup_mspm0g350x_gcc.o
+ .ARM.attributes
+                0x00000081       0x2b ./ti/Hardware/Button.o
+ .ARM.attributes
+                0x000000ac       0x2b ./ti/Hardware/LED.o
+ .ARM.attributes
+                0x000000d7       0x2b ./ti/Hardware/MASTER.o
+ .ARM.attributes
+                0x00000102       0x2b ./ti/Hardware/OLED.o
+ .ARM.attributes
+                0x0000012d       0x2b ./ti/Hardware/Servo.o
+ .ARM.attributes
+                0x00000158       0x2b ./ti/Hardware/VOFA.o
+ .ARM.attributes
+                0x00000183       0x2b ./ti/Hardware/bsp_gyro.o
+ .ARM.attributes
+                0x000001ae       0x2b ./ti/System/Delay.o
+ .ARM.attributes
+                0x000001d9       0x2b ./ti/System/FILTER.o
+ .ARM.attributes
+                0x00000204       0x2b ./ti/System/Other.o
+ .ARM.attributes
+                0x0000022f       0x2b ./ti/System/PID.o
+ .ARM.attributes
+                0x0000025a       0x2b ./ti/driverlib/dl_adc12.o
+ .ARM.attributes
+                0x00000285       0x2b ./ti/driverlib/dl_aes.o
+ .ARM.attributes
+                0x000002b0       0x32 ./ti/driverlib/dl_aesadv.o
+ .ARM.attributes
+                0x000002e2       0x2b ./ti/driverlib/dl_common.o
+ .ARM.attributes
+                0x0000030d       0x32 ./ti/driverlib/dl_comp.o
+ .ARM.attributes
+                0x0000033f       0x2b ./ti/driverlib/dl_crc.o
+ .ARM.attributes
+                0x0000036a       0x32 ./ti/driverlib/dl_crcp.o
+ .ARM.attributes
+                0x0000039c       0x2b ./ti/driverlib/dl_dac12.o
+ .ARM.attributes
+                0x000003c7       0x2b ./ti/driverlib/dl_dma.o
+ .ARM.attributes
+                0x000003f2       0x2b ./ti/driverlib/dl_flashctl.o
+ .ARM.attributes
+                0x0000041d       0x32 ./ti/driverlib/dl_gpamp.o
+ .ARM.attributes
+                0x0000044f       0x32 ./ti/driverlib/dl_gpio.o
+ .ARM.attributes
+                0x00000481       0x2b ./ti/driverlib/dl_i2c.o
+ .ARM.attributes
+                0x000004ac       0x32 ./ti/driverlib/dl_iwdt.o
+ .ARM.attributes
+                0x000004de       0x32 ./ti/driverlib/dl_keystorectl.o
+ .ARM.attributes
+                0x00000510       0x32 ./ti/driverlib/dl_lcd.o
+ .ARM.attributes
+                0x00000542       0x32 ./ti/driverlib/dl_lfss.o
+ .ARM.attributes
+                0x00000574       0x2b ./ti/driverlib/dl_mathacl.o
+ .ARM.attributes
+                0x0000059f       0x2b ./ti/driverlib/dl_mcan.o
+ .ARM.attributes
+                0x000005ca       0x2b ./ti/driverlib/dl_opa.o
+ .ARM.attributes
+                0x000005f5       0x32 ./ti/driverlib/dl_rtc.o
+ .ARM.attributes
+                0x00000627       0x32 ./ti/driverlib/dl_rtc_a.o
+ .ARM.attributes
+                0x00000659       0x32 ./ti/driverlib/dl_rtc_b.o
+ .ARM.attributes
+                0x0000068b       0x2b ./ti/driverlib/dl_rtc_common.o
+ .ARM.attributes
+                0x000006b6       0x32 ./ti/driverlib/dl_scratchpad.o
+ .ARM.attributes
+                0x000006e8       0x2b ./ti/driverlib/dl_spi.o
+ .ARM.attributes
+                0x00000713       0x32 ./ti/driverlib/dl_tamperio.o
+ .ARM.attributes
+                0x00000745       0x2b ./ti/driverlib/dl_timer.o
+ .ARM.attributes
+                0x00000770       0x32 ./ti/driverlib/dl_timera.o
+ .ARM.attributes
+                0x000007a2       0x32 ./ti/driverlib/dl_timerg.o
+ .ARM.attributes
+                0x000007d4       0x2b ./ti/driverlib/dl_trng.o
+ .ARM.attributes
+                0x000007ff       0x2b ./ti/driverlib/dl_uart.o
+ .ARM.attributes
+                0x0000082a       0x2b ./ti/driverlib/dl_vref.o
+ .ARM.attributes
+                0x00000855       0x32 ./ti/driverlib/dl_wwdt.o
+ .ARM.attributes
+                0x00000887       0x32 ./ti/driverlib/m0p/dl_factoryregion.o
+ .ARM.attributes
+                0x000008b9       0x2b ./ti/driverlib/m0p/dl_interrupt.o
+ .ARM.attributes
+                0x000008e4       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c1105_c1106.o
+ .ARM.attributes
+                0x00000916       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0c110x.o
+ .ARM.attributes
+                0x00000948       0x2b ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .ARM.attributes
+                0x00000973       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0gx51x.o
+ .ARM.attributes
+                0x000009a5       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0h321x.o
+ .ARM.attributes
+                0x000009d7       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l111x.o
+ .ARM.attributes
+                0x00000a09       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l11xx_l13xx.o
+ .ARM.attributes
+                0x00000a3b       0x32 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0l122x_l222x.o
+ .ARM.attributes
+                0x00000a6d       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000a8b       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000aa9       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000ac7       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .ARM.attributes
+                0x00000ae5       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+ .ARM.attributes
+                0x00000b11       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+ .ARM.attributes
+                0x00000b3d       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+ .ARM.attributes
+                0x00000b69       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+ .ARM.attributes
+                0x00000b95       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+ .ARM.attributes
+                0x00000bc1       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+ .ARM.attributes
+                0x00000bed       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+ .ARM.attributes
+                0x00000c19       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+ .ARM.attributes
+                0x00000c45       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+ .ARM.attributes
+                0x00000c71       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+ .ARM.attributes
+                0x00000c9d       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+ .ARM.attributes
+                0x00000cc9       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+ .ARM.attributes
+                0x00000cf5       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+ .ARM.attributes
+                0x00000d21       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+ .ARM.attributes
+                0x00000d4d       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+ .ARM.attributes
+                0x00000d79       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+ .ARM.attributes
+                0x00000da5       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+ .ARM.attributes
+                0x00000dd1       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+ .ARM.attributes
+                0x00000dfd       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x00000e1b       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000e47       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000e73       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000e9f       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+ .ARM.attributes
+                0x00000ecb       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000ef7       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .ARM.attributes
+                0x00000f23       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .ARM.attributes
+                0x00000f4f       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+ .ARM.attributes
+                0x00000f7b       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .ARM.attributes
+                0x00000fa7       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+ .ARM.attributes
+                0x00000fd3       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000fff       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x0000102b       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .ARM.attributes
+                0x00001057       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+ .ARM.attributes
+                0x00001083       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x000010af       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+ .ARM.attributes
+                0x000010db       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+ .ARM.attributes
+                0x00001107       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .ARM.attributes
+                0x00001133       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+ .ARM.attributes
+                0x0000115f       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .ARM.attributes
+                0x0000118b       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .ARM.attributes
+                0x000011b7       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .ARM.attributes
+                0x000011e3       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x0000120f       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+ .ARM.attributes
+                0x0000123b       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00001267       0x1b D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+ .ARM.attributes
+                0x00001282       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+ .ARM.attributes
+                0x000012ae       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-ctype_.o)
+ .ARM.attributes
+                0x000012da       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .ARM.attributes
+                0x00001306       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+ .ARM.attributes
+                0x00001332       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x00001350       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x0000136e       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x0000139a       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+ .ARM.attributes
+                0x000013c6       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+ .ARM.attributes
+                0x000013f2       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+ .ARM.attributes
+                0x0000141e       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+ .ARM.attributes
+                0x0000144a       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+ .ARM.attributes
+                0x00001476       0x1e d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x00001494       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
+
+.debug_frame    0x00000000     0x356c
+ .debug_frame   0x00000000       0x84 ./empty.o
+ .debug_frame   0x00000084      0x120 ./ti_msp_dl_config.o
+ .debug_frame   0x000001a4       0x48 ./startup_mspm0g350x_gcc.o
+ .debug_frame   0x000001ec       0x3c ./ti/Hardware/Button.o
+ .debug_frame   0x00000228       0x30 ./ti/Hardware/LED.o
+ .debug_frame   0x00000258       0xe0 ./ti/Hardware/MASTER.o
+ .debug_frame   0x00000338      0x25c ./ti/Hardware/OLED.o
+ .debug_frame   0x00000594       0x58 ./ti/Hardware/Servo.o
+ .debug_frame   0x000005ec      0x108 ./ti/Hardware/VOFA.o
+ .debug_frame   0x000006f4      0x158 ./ti/Hardware/bsp_gyro.o
+ .debug_frame   0x0000084c       0x58 ./ti/System/Delay.o
+ .debug_frame   0x000008a4       0x48 ./ti/System/FILTER.o
+ .debug_frame   0x000008ec       0x54 ./ti/System/Other.o
+ .debug_frame   0x00000940       0x44 ./ti/System/PID.o
+ .debug_frame   0x00000984       0x44 ./ti/driverlib/dl_adc12.o
+ .debug_frame   0x000009c8      0x170 ./ti/driverlib/dl_aes.o
+ .debug_frame   0x00000b38       0x20 ./ti/driverlib/dl_common.o
+ .debug_frame   0x00000b58       0x7c ./ti/driverlib/dl_crc.o
+ .debug_frame   0x00000bd4       0xac ./ti/driverlib/dl_dac12.o
+ .debug_frame   0x00000c80       0x28 ./ti/driverlib/dl_dma.o
+ .debug_frame   0x00000ca8      0x818 ./ti/driverlib/dl_flashctl.o
+ .debug_frame   0x000014c0      0x124 ./ti/driverlib/dl_i2c.o
+ .debug_frame   0x000015e4       0x2c ./ti/driverlib/dl_mathacl.o
+ .debug_frame   0x00001610      0x65c ./ti/driverlib/dl_mcan.o
+ .debug_frame   0x00001c6c       0x48 ./ti/driverlib/dl_opa.o
+ .debug_frame   0x00001cb4      0x138 ./ti/driverlib/dl_rtc_common.o
+ .debug_frame   0x00001dec      0x220 ./ti/driverlib/dl_spi.o
+ .debug_frame   0x0000200c      0x3d4 ./ti/driverlib/dl_timer.o
+ .debug_frame   0x000023e0       0x44 ./ti/driverlib/dl_trng.o
+ .debug_frame   0x00002424      0x1a4 ./ti/driverlib/dl_uart.o
+ .debug_frame   0x000025c8       0x40 ./ti/driverlib/dl_vref.o
+ .debug_frame   0x00002608       0x3c ./ti/driverlib/m0p/dl_interrupt.o
+ .debug_frame   0x00002644      0x118 ./ti/driverlib/m0p/sysctl/dl_sysctl_mspm0g1x0x_g3x0x.o
+ .debug_frame   0x0000275c       0x20 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x0000277c       0x20 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .debug_frame   0x0000279c       0x28 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_fixunssfsi.o)
+ .debug_frame   0x000027c4       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(addsf3.o)
+ .debug_frame   0x000027fc       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divsf3.o)
+ .debug_frame   0x00002834       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqsf2.o)
+ .debug_frame   0x00002860       0x30 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gesf2.o)
+ .debug_frame   0x00002890       0x30 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(lesf2.o)
+ .debug_frame   0x000028c0       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(mulsf3.o)
+ .debug_frame   0x000028fc       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subsf3.o)
+ .debug_frame   0x00002934       0x20 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixsfsi.o)
+ .debug_frame   0x00002954       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsisf.o)
+ .debug_frame   0x00002980       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(adddf3.o)
+ .debug_frame   0x000029b8       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(divdf3.o)
+ .debug_frame   0x000029f4       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(muldf3.o)
+ .debug_frame   0x00002a30       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(subdf3.o)
+ .debug_frame   0x00002a6c       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(fixdfsi.o)
+ .debug_frame   0x00002a98       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatsidf.o)
+ .debug_frame   0x00002ac4       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(extendsfdf2.o)
+ .debug_frame   0x00002af0       0x30 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(truncdfsf2.o)
+ .debug_frame   0x00002b20       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-init.o)
+ .debug_frame   0x00002b4c       0x34 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x00002b80       0x30 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memset.o)
+ .debug_frame   0x00002bb0       0x40 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-vsprintf.o)
+ .debug_frame   0x00002bf0       0x3c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfprintf.o)
+ .debug_frame   0x00002c2c       0x68 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-dtoa.o)
+ .debug_frame   0x00002c94       0x54 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-freer.o)
+ .debug_frame   0x00002ce8       0x40 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-localeconv.o)
+ .debug_frame   0x00002d28       0x3c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mallocr.o)
+ .debug_frame   0x00002d64       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memchr-stub.o)
+ .debug_frame   0x00002d90       0x40 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mlock.o)
+ .debug_frame   0x00002dd0      0x258 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mprec.o)
+ .debug_frame   0x00003028       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-s_frexp.o)
+ .debug_frame   0x00003054       0x2c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-sbrkr.o)
+ .debug_frame   0x00003080       0x28 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strlen-stub.o)
+ .debug_frame   0x000030a8       0x30 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strncpy.o)
+ .debug_frame   0x000030d8       0x68 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-svfiprintf.o)
+ .debug_frame   0x00003140       0x28 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-callocr.o)
+ .debug_frame   0x00003168       0x54 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-locale.o)
+ .debug_frame   0x000031bc       0xb0 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-lock.o)
+ .debug_frame   0x0000326c       0x40 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-mbtowc_r.o)
+ .debug_frame   0x000032ac       0x34 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-memmove.o)
+ .debug_frame   0x000032e0       0x3c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reallocr.o)
+ .debug_frame   0x0000331c       0x48 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-reent.o)
+ .debug_frame   0x00003364       0x20 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-strcmp.o)
+ .debug_frame   0x00003384       0x3c D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libc.a(lib_a-wctomb_r.o)
+ .debug_frame   0x000033c0       0x34 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_atan.o)
+ .debug_frame   0x000033f4       0x20 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libm.a(lib_a-sf_fabs.o)
+ .debug_frame   0x00003414       0x3c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00003450       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(eqdf2.o)
+ .debug_frame   0x00003488       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(gedf2.o)
+ .debug_frame   0x000034c0       0x38 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(ledf2.o)
+ .debug_frame   0x000034f8       0x2c d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(unorddf2.o)
+ .debug_frame   0x00003524       0x28 d:/ti/ccs/gcc_arm_none_eabi_9_2_1/bin/../lib/gcc/arm-none-eabi/9.2.1/thumb/v6-m/nofp\libgcc.a(floatunsidf.o)
+ .debug_frame   0x0000354c       0x20 D:/Ti/CCS/gcc_arm_none_eabi_9_2_1/arm-none-eabi/lib/thumb/v6-m/nofp\libnosys.a(sbrk.o)
